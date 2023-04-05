@@ -16,23 +16,23 @@
 
 ## 4 – Choose UnitTestBot client:
 
-### a – Visual Studio Code plugin
+### 4a – Visual Studio Code plugin
 
 * [Install or update plugin]()
 * [Generate tests with default configuration]()
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
-### b – CLion plugin
+### 4b – CLion plugin
 
 * [Install or update plugin]()
 * [Generate tests with default configuration]()
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
-### c – Command-line interface
+### 4c – Command-line interface
 
-### d – GitHub Action
+### 4d – GitHub Action
 
 ## Troubleshooting tips
 
