@@ -12,7 +12,7 @@
 * [if you have Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-windows)
 * [if you have macOS](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-macos)
 
-## 3 – Install UnitTestBot server
+## 3 – [Install UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
 
 ## 4 – Choose UnitTestBot client:
 
