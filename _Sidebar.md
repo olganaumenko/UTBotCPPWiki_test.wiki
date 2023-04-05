@@ -6,31 +6,33 @@
 
 ## 1 – Check system requirements
 
-## Prepare the environment depending on your OS
+## 2 – Prepare the environment depending on your OS
 
 * [Linux]()
 * [Windows]()
 * [macOS]()
 
-## Install UnitTestBot server
+## 3 – Install UnitTestBot server
 
-## Visual Studio Code plugin
+## 4 – Choose UnitTestBot client 
 
-* [Install or update plugin]()
-* [Generate tests with default configuration]()
-* [Fine-tune test generation]()
-* [Get use of test results]()
-
-## CLion plugin
+### Visual Studio Code plugin
 
 * [Install or update plugin]()
 * [Generate tests with default configuration]()
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
-## Command-line interface
+### CLion plugin
 
-## GitHub Action
+* [Install or update plugin]()
+* [Generate tests with default configuration]()
+* [Fine-tune test generation]()
+* [Get use of test results]()
+
+### Command-line interface
+
+### GitHub Action
 
 ## Troubleshooting tips
 
