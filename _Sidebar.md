@@ -6,11 +6,11 @@
 
 ## 1 – Check system requirements
 
-## 2 – Prepare the environment depending on your OS
+## 2 – Prepare the environment
 
-* [Linux]()
-* [Windows]()
-* [macOS]()
+* [if you have Linux]()
+* [if you have Windows]()
+* [if you have macOS]()
 
 ## 3 – Install UnitTestBot server
 
