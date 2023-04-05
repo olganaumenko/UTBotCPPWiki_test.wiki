@@ -4,7 +4,7 @@
 * [Why to install both server and client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro#why-to-install-both-unittestbot-server-and-client)
 * [Make sure you can build your project](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro#make-sure-you-can-build-your-project)
 
-## 1 – Check system requirements
+## 1 – [Check system requirements](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/system-requirements)
 
 ## 2 – Prepare the environment
 
