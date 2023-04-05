@@ -14,9 +14,9 @@
 
 ## 3 – Install UnitTestBot server
 
-## 4 – Choose UnitTestBot client 
+## 4 – Choose UnitTestBot client:
 
-### Visual Studio Code plugin
+    ### Visual Studio Code plugin
 
 * [Install or update plugin]()
 * [Generate tests with default configuration]()
