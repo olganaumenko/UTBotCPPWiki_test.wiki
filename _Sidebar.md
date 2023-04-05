@@ -6,11 +6,11 @@
 
 ## 1 – [Check system requirements](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/system-requirements)
 
-## 2 – Prepare the environment
+## 2 – [Prepare the environment](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env)
 
-* [if you have Linux]()
-* [if you have Windows]()
-* [if you have macOS]()
+* [if you have Linux](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-linux)
+* [if you have Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-windows)
+* [if you have macOS](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-macos)
 
 ## 3 – Install UnitTestBot server
 
