@@ -1,4 +1,6 @@
-# What is UnitTestBot C/C++
+# Intro
+
+## What is UnitTestBot C/C++
 
 UnitTestBot C/C++ is a user-friendly wrapper over the enhanced KLEE symbolic execution engine.
 
@@ -8,7 +10,7 @@ and afterwork being far from a “one-click” solution.
 
 UnitTestBot automates all these stages and provides users with a step-by-step wizard UI. 
 
-# Why to install both server and client
+## Why to install both server and client
 
 The KLEE engine requires using a specific toolchain: exact LLVM and GCC versions,
 and a particular solver. Sometimes some other version of the necessary utility is installed on a user 
@@ -18,12 +20,12 @@ To overcome this, we implemented UnitTestBot C/C++ based on a client-server mode
 where UnitTestBot C/C++ deploys the necessary _toolchain_ and performs the _resource-consuming operations_. The server may be 
 local or remote, if necessary.
 
-# Make sure you can build your project
+## Make sure you can build your project
 
 Make sure you can build the C/C++ project you would like to generate tests for!
 If you cannot build your own project, you will not be able to generate tests using UnitTestBot C/C++.
 
-# Check the supported language features
+## Check the supported language features
 
 Though KLEE is a mature project, it still supports not all the C language constructs. For UnitTestBot C/C++, we 
 implemented several KLEE patches to support _floating point_ types, _input/output_ operations, and _inline 
