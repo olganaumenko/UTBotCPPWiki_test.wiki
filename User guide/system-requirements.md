@@ -1,12 +1,12 @@
 # System requirements
 
-## Processor architectures
+## Processor architecture
 
 | Supported    | Not supported |
 |--------------|---------------|
 | x86 and x64  |      ARM      |
 
-## Supported operating systems
+## Operating system
 
 _Note:_ you need Ubuntu 18.04–20.04 to install UnitTestBot C/C++ server.
 
@@ -17,7 +17,7 @@ _Note:_ you need Ubuntu 18.04–20.04 to install UnitTestBot C/C++ server.
 | macOS                      | Docker installation                                            |
 | Windows                    | WSL1/WSL2 (with Ubuntu 18.04 or later) or Docker installation  |
 
-## Supported IDEs
+## IDE
 
 You can install UnitTestBot C/C++ plugin for these IDEs:
 
