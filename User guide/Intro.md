@@ -23,7 +23,7 @@ local or remote, if necessary.
 Make sure you can build the C/C++ project you would like to generate tests for!
 If you cannot build your own project, you will not be able to generate tests using UnitTestBot.
 
-# Language support
+# Check the supported language features
 
 Though KLEE is a mature project, it still supports not all the C language constructs. For UnitTestBot C/C++, we 
 implemented several KLEE patches to support _floating point_ types, _input/output_ operations, and _inline 
