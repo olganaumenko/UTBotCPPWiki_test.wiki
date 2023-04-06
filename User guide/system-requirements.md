@@ -8,7 +8,7 @@
 
 ## Operating system
 
-_Note:_ you need Ubuntu 18.04–20.04 to install UnitTestBot C/C++ server.
+You need Ubuntu 18.04–20.04 to install UnitTestBot C/C++ server.
 
 | OS on your computer        | UnitTestBot C/C++ installation                                 |
 |:---------------------------|:---------------------------------------------------------------|
