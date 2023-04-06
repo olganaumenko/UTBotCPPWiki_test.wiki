@@ -15,13 +15,13 @@ and a particular solver. Sometimes some other version of the necessary utility i
 machine — it may cause a version conflict: one cannot use different LLVM or compiler versions in a one-machine configuration.
 
 To overcome this, we implemented UnitTestBot C/C++ based on a client-server model: it is a server on a virtual machine 
-where UnitTestBot C/C++ deploys the necessary toolchain and performs the resource-consuming operations. The server may be 
+where UnitTestBot C/C++ deploys the necessary _toolchain_ and performs the _resource-consuming operations_. The server may be 
 local or remote, if necessary.
 
 # Make sure you can build your project
 
 Make sure you can build the C/C++ project you would like to generate tests for!
-If you cannot build your own project, you will not be able to generate tests using UnitTestBot.
+If you cannot build your own project, you will not be able to generate tests using UnitTestBot C/C++.
 
 # Check the supported language features
 

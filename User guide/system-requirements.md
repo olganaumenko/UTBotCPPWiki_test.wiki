@@ -1,26 +1,25 @@
-<!---
-name: System Requirements
-route: /docs/cpp/sys-requirements
-parent: Documentation
-menu: General
-description: UnitTestBot requires Visual Studio Code 1.50 or higher and Ubuntu 18.04 or higher to run server on.
---->
+# System requirements
 
-# System Requirements and Supported Systems
+## Processor architectures
 
-## Client Side Plugin
+| Supported    | Not supported |
+|--------------|---------------|
+| x86 and x64  |      ARM      |
 
- - VS Code 1.50+
- - CLion 2021.3+
+## Supported operating systems
 
-## Server Side
+_Note:_ you need Ubuntu 18.04–20.04 to install UnitTestBot C/C++ server.
 
-**Operating Systems**
+| OS on your computer        | UnitTestBot C/C++ installation                                 |
+|:---------------------------|:---------------------------------------------------------------|
+| Ubuntu 18.04–20.04         | native or Docker installation                                  |
+| other Linux distributions  | Docker installation                                            |
+| macOS                      | Docker installation                                            |
+| Windows                    | WSL1/WSL2 (with Ubuntu 18.04 or later) or Docker installation  |
 
-Linux : Ubuntu 18.04, 20.04
+## Supported IDEs
 
-Windows : WSL 1, 2 with Ubuntu 18.04+
+You can install UnitTestBot C/C++ plugin for these IDEs:
 
-## Supported Systems
-
-UnitTestBot C/C++ runs on x86 and x64 processors (ARM processors are not supported).
+* [Visual Studio Code](https://code.visualstudio.com/Download) 1.50 or later
+* [CLion](https://www.jetbrains.com/clion/download/#section=windows) 2021.3 or later
