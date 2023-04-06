@@ -1,16 +1,32 @@
 # What is UnitTestBot C/C++
 
-UnitTestBot C/C++ is a user-friendly wrapper over the enhanced KLEE symbolic execution engine:
+UnitTestBot C/C++ is a user-friendly wrapper over the enhanced KLEE symbolic execution engine.
 
+The KLEE engine is built on top of the LLVM compiler infrastructure and can automatically generate inputs for C code 
+unit testing. While it is a well-developed and maintained tool, it requires environment preparation, preprocessing, 
+and afterwork being far from a “one-click” solution.
 
+UnitTestBot automates all these stages and provides users with a step-by-step wizard UI. 
 
-Limited support for C++
-Check supported C and C++ features.
+# Why to install both server and client
 
-# Why to install both UnitTestBot server and client
+The KLEE engine requires using a specific toolchain: exact LLVM and GCC versions,
+and a particular solver. Sometimes some other version of the necessary utility is installed on a user 
+machine — it may cause a version conflict: one cannot use different LLVM or compiler versions in a one-machine configuration.
 
-
+To overcome this, we implemented UnitTestBot C/C++ based on a client-server model: it is a server on a virtual machine 
+where UnitTestBot C/C++ deploys the necessary toolchain and performs the resource-consuming operations. The server may be 
+local or remote, if necessary.
 
 # Make sure you can build your project
 
-Before using UnitTestBot, make sure you can build the C project you would like to generate tests for!
+Make sure you can build the C/C++ project you would like to generate tests for!
+If you cannot build your own project, you will not be able to generate tests using UnitTestBot.
+
+# Language support
+
+Though KLEE is a mature project, it still supports not all the C language constructs. For UnitTestBot C/C++, we 
+implemented several KLEE patches to support _floating point_ types, _input/output_ operations, and _inline 
+assemblies_.
+
+UnitTestBot C/C++ still has limited support for C++ features. Check supported [C](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/c-syntax) and [C++](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cpp-syntax) syntax.

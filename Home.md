@@ -1,12 +1,10 @@
 # Welcome to UnitTestBot C/C++ Wiki!
 
-UnitTestBot C/C++ is a user-friendly wrapper over the enhanced KLEE symbolic execution engine.
+Generate ready-to-use test cases for your C/C++ code and feel free to contribute.
 
-Generate ready-to-use test cases for your C or C++ code, and feel free to contribute.
+# How to generate tests for your code
 
-# How to use
-
-1. [Make sure you can build your C project](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro#make-sure-you-can-build-your-project).
+1. [Make sure you can build your project](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro#make-sure-you-can-build-your-project).
 2. [Check system requirements](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/system-requirements).
 3. [Prepare the environment](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env) depending on your OS.
 4. [Install the UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server).
@@ -20,5 +18,5 @@ Generate ready-to-use test cases for your C or C++ code, and feel free to contri
 
 For fixing issues, refer to [Troubleshooting](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/troubleshooting) tips.
 
-# How to contribute
+# How to contribute to UnitTestBot C/C++ project
 
