@@ -12,33 +12,33 @@
 * [if you have Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-windows)
 * [if you have macOS](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-macos)
 
-## 3 – [Install UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
+## 3 – [Install the UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
 
-## 4 – Choose UnitTestBot client:
+## 4 – Choose the UnitTestBot client:
 
-### 4a – Visual Studio Code plugin
-
-* [Install or update plugin]()
-* [Generate tests with default configuration]()
-* [Fine-tune test generation]()
-* [Get use of test results]()
-
-### 4b – CLion plugin
+### 4a – [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vs-code-plugin_draft)
 
 * [Install or update plugin]()
 * [Generate tests with default configuration]()
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
-### 4c – Command-line interface
+### 4b – [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-plugin-draft)
 
-### 4d – GitHub Action
+* [Install or update plugin]()
+* [Generate tests with default configuration]()
+* [Fine-tune test generation]()
+* [Get use of test results]()
 
-## Troubleshooting tips
+### 4c – [Command-line interface](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cli-draft)
+
+### 4d – [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/CodeAnalyzer)
+
+## [Troubleshooting](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/troubleshooting)
 
 ## Supported syntax
 
-* C
-* C++
+* [C](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/c-syntax)
+* [C++](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cpp-syntax)
 
 # Contributor guides
