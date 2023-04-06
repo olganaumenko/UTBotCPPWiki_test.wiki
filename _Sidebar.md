@@ -9,33 +9,31 @@
 
 ## 1 – [Check system requirements](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/system-requirements)
 
-## 2 – [Prepare the environment](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env)
+## 2 – [Install the UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
 
 * [if you have Linux](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-linux)
 * [if you have Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-windows)
 * [if you have macOS](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/prepare_env#if-you-have-macos)
 
-## 3 – [Install the UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
+## 3 – Choose the UnitTestBot client:
 
-## 4 – Choose the UnitTestBot client:
-
-### 4a – [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vs-code-plugin_draft)
+### 3a – [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vs-code-plugin_draft)
 
 * [Install or update plugin]()
 * [Generate tests with default configuration]()
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
-### 4b – [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-plugin-draft)
+### 3b – [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-plugin-draft)
 
 * [Install or update plugin]()
 * [Generate tests with default configuration]()
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
-### 4c – [Command-line interface](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cli-draft)
+### 3c – [Command-line interface](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cli-draft)
 
-### 4d – [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/CodeAnalyzer)
+### 3d – [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/CodeAnalyzer)
 
 ## [Troubleshooting](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/troubleshooting)
 

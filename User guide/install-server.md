@@ -1,3 +1,46 @@
+# Prepare the environment to install the UnitTestBot C/C++ server
+
+To meet the [system requirements](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/system-requirements), choose one of the UnitTestBot C/C++ installation options and prepare the
+corresponding environment.
+
+For all cases, you can install the server locally or remotely (on the other machine).
+
+## If you have Linux
+
+### Native installation
+
+(for Ubuntu 18.04–20.04 only)
+
+
+
+### Docker installation
+
+(for other Linux distributions)
+
+
+
+## If you have macOS
+
+### Docker installation
+
+
+
+## If you have Windows
+
+### WSL1/WSL2
+
+(with Ubuntu 18.04 or later)
+
+
+### Docker installation
+
+
+
+
+
+
+
+
 # Install UnitTestBot server
 
 
