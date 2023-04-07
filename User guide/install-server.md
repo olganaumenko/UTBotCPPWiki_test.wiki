@@ -103,7 +103,7 @@ sudo update-alternatives --config gcc
 </details>
 
 <details>
-  <summary>Install the UnitTestBot C/C++ server</summary>
+  <summary>Install the UnitTestBot C/C++ server in WSL2</summary>
 
 1. Create the directory:
   ```bash
@@ -192,7 +192,7 @@ exit
 </details>
 
 <details>
-    <summary>Install the UnitTestBot server in a Docker container</summary>summary>
+    <summary>Install the UnitTestBot C/C++ server in a Docker container</summary>summary>
 
 1. Download a ZIP archive with the release artifact (you can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases)) to your working directory.
 2. Copy the downloaded archive to the Docker container:
