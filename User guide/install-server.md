@@ -3,13 +3,20 @@
 To meet the [system requirements](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/system-requirements), choose one of the UnitTestBot C/C++ installation options and prepare the
 corresponding environment. For all options, you can install the server locally or remotely (on the other machine).
 
-TOC
+<!-- TOC -->
+  * [If you have Linux](#if-you-have-linux)
+    * [Native installation for Ubuntu 18.04–20.04](#native-installation-for-ubuntu-18042004)
+    * [Docker installation (for various Linux distributions)](#docker-installation--for-various-linux-distributions-)
+  * [If you have Windows](#if-you-have-windows)
+    * [Windows Subsystem for Linux (WSL2) installation](#windows-subsystem-for-linux--wsl2--installation)
+    * [Docker installation](#docker-installation)
+  * [If you have macOS](#if-you-have-macos)
+    * [Docker installation](#docker-installation-1)
+<!-- TOC -->
 
 ## If you have Linux
 
-### Native installation
-
-_Note:_ the following scenario works for Ubuntu 18.04–20.04 only.
+### Native installation for Ubuntu 18.04–20.04
 
 To install and run the UnitTestBot C/C++ server on a Linux host:
 
@@ -32,9 +39,7 @@ Watch the UnitTestBot C/C++ server deployment demo (as well as mounting a simple
 ![serverInstallGif](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/gifs/serverInstall.gif)
 </details>
 
-### Docker installation
-(for various Linux distributions)
-
+### Docker installation (for various Linux distributions)
 
 ## If you have Windows
 
@@ -148,86 +153,7 @@ with the necessary permissions.
 
 ### Docker installation
 
-Create docker container for tests
-
-Create container
-```bash
-docker container create -i -t -p 5522:22 -p 5521:2121 --name utbot-test ubuntu:20.04 #5522 ssh port, 5521 utbot port
-docker start utbot-test
-```
-
-Go into container
-```bash
-docker exec -it utbot-test /bin/bash
-```
-
-Install dependency
-```bash
-apt update && apt install sudo vim openssh-server unzip gcc-9 g++-9 make -y
-```
-
-Create user
-```bash
-useradd -m utbot
-usermod -aG sudo utbot
-```
-
-Set user password
-```bash
-passwd utbot
-```
-
-Set up ssh
-```bash
-service ssh start
-```
-
-Exit from docker
-```bash
-exit
-```
-
-## Setup UTBotCpp
-
-Download archive from result of [github publish UTBot as an archive](https://github.com/UnitTestBot/UTBotCpp/actions/workflows/publish-utbot.yml)
-
-Copy archive to docker
-```bash
-scp -P 5522 utbot-dev-2022.7.198.zip utbot@127.0.0.1:/home/utbot/
-```
-
-ssh into docker
-```bash
-ssh utbot@127.0.0.1 -p 5522
-```
-
-Setup UTBotCpp
-```bash
-chsh -s /bin/bash  #change sh to bash
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-9
-sudo update-alternatives --config gcc
-unzip utbot-dev-2022.7.198.zip
-chmod +x unpack_and_run_utbot.sh
-./unpack_and_run_utbot.sh
-```
-
-## Next same as [step-by-step](https://github.com/UnitTestBot/UTBotCpp/wiki/step-by-step)
-
-
-
-
-
-
-
-
-<!---
 ## If you have macOS
+
 ### Docker installation
---->
-
-
-
-
-
-# Install UnitTestBot server
 
