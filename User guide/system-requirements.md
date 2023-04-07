@@ -8,14 +8,15 @@
 
 ## Operating system
 
-You need Ubuntu 18.04–20.04 to install UnitTestBot C/C++ server.
+To install UnitTestBot C/C++ client, it is OK to have a Linux, macOS, or Windows machine.
+To install UnitTestBot C/C++ server, you need Ubuntu 18.04–20.04.
 
-| OS on your computer        | UnitTestBot C/C++ installation                                |
-|:---------------------------|:--------------------------------------------------------------|
-| Ubuntu 18.04–20.04         | native or Docker installation                                 |
-| other Linux distributions  | Docker installation                                           |
-| macOS                      | Docker installation                                           |
-| Windows                    | WSL1/WSL2 (with Ubuntu 18.04 or later) or Docker installation |
+| OS on your computer (for client installation) | Server installation options |
+|:----------------------------------------------|:----------------------------|
+| Ubuntu 18.04–20.04                            | native or via Docker        |
+| other Linux distributions                     | via Docker                  |
+| macOS                                         | via Docker                  |
+| Windows                                       | via WSL1/WSL2 or Docker     |
 
 ## IDE
 
