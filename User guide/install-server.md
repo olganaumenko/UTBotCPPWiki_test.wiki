@@ -35,7 +35,7 @@ $ ./utbot_server_restart.sh $PORT
 ```
 
 <details>
-  <summary><ins>Watch demo</ins>ins></summary>
+  <summary><ins>Watch demo</ins></summary>
 ![serverInstallGif](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/gifs/serverInstall.gif)
 </details>
 
