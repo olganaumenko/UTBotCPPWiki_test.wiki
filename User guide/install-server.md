@@ -33,9 +33,9 @@ To run the UnitTestBot C/C++ server on the other port, navigate to the `utbot_di
 ```sh
 $ ./utbot_server_restart.sh $PORT
 ```
-Watch the UnitTestBot C/C++ server deployment demo (as well as mounting a simple C project):
+
 <details>
-  <summary>Watch demo</summary>
+  <summary><ins>Watch demo</ins>ins></summary>
 ![serverInstallGif](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/gifs/serverInstall.gif)
 </details>
 
