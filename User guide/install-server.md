@@ -28,10 +28,8 @@ To run the UnitTestBot C/C++ server on the other port, navigate to the `utbot_di
 ```sh
 $ ./utbot_server_restart.sh $PORT
 ```
-Watch the UnitTestBot C/C++ server deployment demo as well as mounting a simple C project:
+Watch the UnitTestBot C/C++ server deployment demo (as well as mounting a simple C project):
 ![serverInstallGif](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/gifs/serverInstall.gif)
-
-
 
 ### Docker installation
 (for various Linux distributions)
@@ -50,7 +48,8 @@ it, if necessary.
    **Hyper-V** features.
 5. Enable virtualization via BIOS.
 
-#### Install WSL2 on you Windows 10 or Windows 11 machine:
+<details>
+  <summary>Install WSL2 on you Windows 10 or Windows 11 machine:</summary>
 
 1. Create an empty WSL2 container with Ubuntu 18.04 (you may need to run commands as administrator):
 
@@ -94,8 +93,10 @@ sudo apt-get install gcc-9 g++-9 -y
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-9
 sudo update-alternatives --config gcc
 ```
+</details>
 
-#### Install the UnitTestBot C/C++ server in your WSL2 container
+<details>
+  <summary>Install the UnitTestBot C/C++ server in your WSL2 container</summary>
 
 1. Create the directory:
   ```bash
@@ -123,8 +124,10 @@ sudo update-alternatives --config gcc
   ```
 _Note:_ the UnitTestBot C/C++ server must be run with the _root_ privileges to get access to the Windows File System 
 with the necessary permissions.
+</details>
 
-#### How to start/restart the UnitTestBot server
+<details>
+  <summary>Start (restart) the UnitTestBot server</summary>
 
 * You can restart the UnitTestBot C/C++ server only. From the home directory of the "utbot" user in your WSL2 
   container (check your directory path), run:
@@ -140,6 +143,7 @@ with the necessary permissions.
   ```bash
   sudo ~/utbotcpp/utbot_distr/utbot_server_restart.sh
   ```
+  </details>
 
 ### Docker installation
 
