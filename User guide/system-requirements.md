@@ -2,13 +2,14 @@
 
 ## Processor architecture
 
-| Supported    | Not supported |
-|--------------|---------------|
-| x86 and x64  |      ARM      |
+| Supported | Not supported |
+|-----------|---------------|
+| x86, x64  |      ARM      |
 
 ## Operating system
 
 To install UnitTestBot C/C++ client, it is OK to have a Linux, macOS, or Windows machine.
+
 To install UnitTestBot C/C++ server, you need Ubuntu 18.04–20.04.
 
 | OS on your computer (for client installation) | Server installation options |
