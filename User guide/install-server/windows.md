@@ -1,4 +1,4 @@
-# If you have Windows
+# Install UnitTestBot C/C++ server: if you have Windows
 
 ## Windows Subsystem for Linux (WSL2) installation
 

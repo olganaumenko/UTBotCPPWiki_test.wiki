@@ -1,4 +1,4 @@
-# If you have Linux
+# Install UnitTestBot C/C++ server: if you have Linux
 
 ## Native installation for Ubuntu 18.04–20.04
 
