@@ -1,3 +1,3 @@
-## Install UnitTestBot C/C++ server: if you have macOS
+# Install UnitTestBot C/C++ server: if you have macOS
 
-### Docker installation
+## Docker installation
