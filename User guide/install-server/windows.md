@@ -109,7 +109,12 @@ with the necessary permissions.
 
 ## Docker installation
 
-On a Windows machine, you can use Docker via WSL. Set up the [Docker Desktop WSL 2 backend](https://docs.docker.com/desktop/windows/wsl/) on Windows.
+On a Windows machine, you can use Docker via WSL.
+
+<details>
+    <summary>Set up the Docker Desktop WSL 2 backend</summary>
+Refer to the <a href="https://docs.docker.com/desktop/windows/wsl/">instructions</a> on how to set up the Docker Desktop WSL 2 backend on Windows.
+</details>
 
 <details>
     <summary>Create a Docker container with Ubuntu 20.04</summary>
