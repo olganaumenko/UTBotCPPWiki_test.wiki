@@ -22,7 +22,7 @@ it, if necessary.
 
 1. Open **Task manager** (press **Ctrl+Alt+Del**), choose **Performance** and check if virtualization is enabled. If 
    not, perform the following two steps.
-3. If virtualization is disabled, find **Turn Windows Features on or off** in Windows settings and turn on 
+3. Find **Turn Windows Features on or off** in Windows settings and turn on 
    **Hyper-V** features.
 5. Enable virtualization via BIOS.
 
@@ -34,7 +34,7 @@ it, if necessary.
 wsl --install -d Ubuntu-18.04
 ```
 
-2. Perform the initial setup for WSL2 user (in out example, we use 'utbot'):
+2. Perform the initial setup for WSL2 user (in this example, we use "utbot"):
 
   ```bash
   Installing, this may take a few minutes...
@@ -85,11 +85,7 @@ sudo update-alternatives --config gcc
   ```bash
   wget https://github.com/UnitTestBot/UTBotCpp/releases/download/2022.12.0/utbot-release-2022.12.0.zip
   ```
-* Install the `unzip` utility:
-```bash
-  sudo apt-get install unzip
-```
-* Unarchive the downloaded ZIP-file:
+* Unarchive the downloaded ZIP-file (make sure you have the `unzip` utility installed: `sudo apt-get install unzip`):
   ```bash
   unzip utbot-release-2022.12.0.zip
   ```
@@ -97,16 +93,16 @@ sudo update-alternatives --config gcc
   ```bash
    tar -xvzf utbot_distr.tar.gz
   ```
-* Install and run the server under the `root`:
+* Install and run the server with the _root_ privileges:
   ```bash
   sudo chmod +x unpack_and_run_utbot.sh && ./unpack_and_run_utbot.sh
   ```
-_Note:_ UnitTestBot C/C++ must be run under the root to get access to the Windows File System with the necessary 
-permissions.
+_Note:_ UnitTestBot C/C++ must be run with the _root_ privileges to get access to the Windows File System with the 
+necessary permissions.
 
 #### How to start/restart the UnitTestBot server
 
-* You can restart the UnitTestBot C/C++ server only. From the home directory of the `utbot` user in your WSL2 
+* You can restart the UnitTestBot C/C++ server only. From the home directory of the "utbot" user in your WSL2 
   container (check your directory path), run:
   ```bash
   sudo ~/utbotcpp/utbot_distr/utbot_server_restart.sh
@@ -115,7 +111,8 @@ permissions.
   ```PowerShell
   wsl --terminate Ubuntu-18.04
   ```
-  Run the WSL2 _Ubuntu-18.04_ container again and start the server by an internal script (check your directory path):
+  Run the WSL2 _Ubuntu-18.04_ container again and start the server using the internal script (check your directory 
+  path):
   ```bash
   sudo ~/utbotcpp/utbot_distr/utbot_server_restart.sh
   ```
