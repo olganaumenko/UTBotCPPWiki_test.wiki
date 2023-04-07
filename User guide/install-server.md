@@ -45,8 +45,7 @@ $ ./utbot_server_restart.sh $PORT
 
 ### Windows Subsystem for Linux (WSL2) installation
 
-Before installing WSL1 or WSL2 on you Windows 10 or Windows 11 machine, check if virtualization is enabled. Enable 
-it, if necessary.
+Before installing WSL1 or WSL2 on you Windows 10 or Windows 11 machine, make sure virtualization is enabled:
 
 1. Open **Task manager** (press **Ctrl+Alt+Del**), choose **Performance** and check if virtualization is enabled. If 
    not, perform the following two steps.
