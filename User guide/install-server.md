@@ -5,13 +5,37 @@ corresponding environment.
 
 For all options, you can install the server locally or remotely (on the other machine).
 
-<!---
+TOC
+
 ## If you have Linux
+
 ### Native installation
-(for Ubuntu 18.04–20.04 only)
+
+_Note:_ the following scenario works for Ubuntu 18.04–20.04 only.
+
+To install and run the UnitTestBot C/C++ server on a Linux host:
+
+1. Download a ZIP archive with the release artifact (you can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases)) to your working directory. 
+2. Unarchive the downloaded ZIP file.
+3. To unpack the necessary dependencies and to run the server executable, run the script:
+```sh
+$ chmod +x unpack_and_run_utbot.sh && ./unpack_and_run_utbot.sh
+```
+You will get information about the server process ID, the logging path, the path to temporary artifacts and the port 
+(the default option is `2121`). You can kill the server using `kill $pid`.
+
+To run the UnitTestBot C/C++ server on the other port, navigate to the `utbot_distr` directory and run the script:
+```sh
+$ ./utbot_server_restart.sh $PORT
+```
+Watch the UnitTestBot C/C++ server deployment demo as well as mounting a simple C project:
+![serverInstallGif](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/gifs/serverInstall.gif)
+
+
+
 ### Docker installation
-(for other Linux distributions)
---->
+(for various Linux distributions)
+
 
 ## If you have Windows
 
@@ -81,12 +105,11 @@ sudo update-alternatives --config gcc
   ```bash
   cd utbotcpp 
   ```
-3. Download archive from release artifacts (you can choose the release on [GitHub](https://github.
-com/UnitTestBot/UTBotCpp/releases)):
+3. Download a ZIP archive with the release artifact (you can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases)):
   ```bash
   wget https://github.com/UnitTestBot/UTBotCpp/releases/download/2022.12.0/utbot-release-2022.12.0.zip
   ```
-4. Unarchive the downloaded ZIP-file (make sure you have the `unzip` utility installed: `sudo apt-get install unzip`):
+4. Unarchive the downloaded ZIP file (make sure you have the `unzip` utility installed: `sudo apt-get install unzip`):
   ```bash
   unzip utbot-release-2022.12.0.zip
   ```
@@ -203,46 +226,3 @@ chmod +x unpack_and_run_utbot.sh
 
 # Install UnitTestBot server
 
-
-<!---
-name: Installing and Setting Up the UTBot Server
-route: /docs/cpp/installation/installing-the-utbot-server
-parent: Documentation
-menu: Installation
-description: A step-by-step instruction to install and run the UTBot Server on a Linux host. 
---->
-
-# Installing and Setting Up the UTBot Server
-
-This page provides a step-by-step instruction to install and run the **UTBot Server** on a Linux host.
-* For install on Windows Subsystem for Linux, see [UTBot in WSL](docker-free-wsl2).
-* For list of supported platforms, see [system requirements](system-requirements).
-
-You probably would want to install [UTBot VS Code Plugin](install-vscode-plugin) after you finish server instalation.
-
-## Steps to Install
-
-1. Place [release](https://github.com/UnitTestBot/UTBotCpp/releases) zip archive in your working directory.
-
-2. Unzip archive
-
-3. Run the script:
-
-```sh
-$ chmod +x unpack_and_run_utbot.sh && ./unpack_and_run_utbot.sh
-```
-
-3. The script will unpack required dependencies in a folder and then run server executable. You will be given
-   information about its process id, logging path, path to temporary artifacts and port (the default option is `2121`).
-   At any time you can kill the server using `kill $pid`. If you want to launch UTBot server on another port, you can
-   enter the directory `utbot_distr` and call the script
-
-```sh
-$ ./utbot_server_restart.sh $PORT
-````
-
-## Installation Demo
-
-The animation below demonstrates the deploying process for the UTBot Server and mounting a simple C project inside it.
-
-![serverInstallGif](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/gifs/serverInstall.gif)
