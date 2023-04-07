@@ -73,32 +73,33 @@ sudo update-alternatives --config gcc
 
 #### Install the UnitTestBot C/C++ server in your WSL2 container
 
-* Create the directory:
+1. Create the directory:
   ```bash
   mkdir utbotcpp 
   ```
-* Navigate to the created `utbotcpp` directory:
+2. Navigate to the created `utbotcpp` directory:
   ```bash
   cd utbotcpp 
   ```
-* Download archive from release artifacts (you can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases)):
+3. Download archive from release artifacts (you can choose the release on [GitHub](https://github.
+com/UnitTestBot/UTBotCpp/releases)):
   ```bash
   wget https://github.com/UnitTestBot/UTBotCpp/releases/download/2022.12.0/utbot-release-2022.12.0.zip
   ```
-* Unarchive the downloaded ZIP-file (make sure you have the `unzip` utility installed: `sudo apt-get install unzip`):
+4. Unarchive the downloaded ZIP-file (make sure you have the `unzip` utility installed: `sudo apt-get install unzip`):
   ```bash
   unzip utbot-release-2022.12.0.zip
   ```
-* Unpack the _tar_ archive:
+5. Unpack the _tar_ archive:
   ```bash
    tar -xvzf utbot_distr.tar.gz
   ```
-* Install and run the server with the _root_ privileges:
+6. Install and run the server with the _root_ privileges:
   ```bash
   sudo chmod +x unpack_and_run_utbot.sh && ./unpack_and_run_utbot.sh
   ```
-_Note:_ UnitTestBot C/C++ must be run with the _root_ privileges to get access to the Windows File System with the 
-necessary permissions.
+_Note:_ the UnitTestBot C/C++ server must be run with the _root_ privileges to get access to the Windows File System 
+with the necessary permissions.
 
 #### How to start/restart the UnitTestBot server
 
