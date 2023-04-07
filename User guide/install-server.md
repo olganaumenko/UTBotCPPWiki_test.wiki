@@ -6,7 +6,7 @@ corresponding environment. For all options, you can install the server locally o
 <!-- TOC -->
   * [If you have Linux](#if-you-have-linux)
     * [Native installation for Ubuntu 18.04–20.04](#native-installation-for-ubuntu-18042004)
-    * [Docker installation (for various Linux distributions)](#docker-installation--for-various-linux-distributions-)
+    * [Docker installation for various Linux distributions](#docker-installation--for-various-linux-distributions-)
   * [If you have Windows](#if-you-have-windows)
     * [Windows Subsystem for Linux (WSL2) installation](#windows-subsystem-for-linux--wsl2--installation)
     * [Docker installation](#docker-installation)
@@ -27,7 +27,7 @@ To install and run the UnitTestBot C/C++ server on a Linux host:
 $ chmod +x unpack_and_run_utbot.sh && ./unpack_and_run_utbot.sh
 ```
 You will get information about the server process ID, the logging path, the path to temporary artifacts and the port 
-(the default option is `2121`). You can kill the server using `kill $pid`.
+(the default option is `2121`). To kill the server, use `kill $pid`.
 
 To run the UnitTestBot C/C++ server on the other port, navigate to the `utbot_distr` directory and run the script:
 ```sh
@@ -40,6 +40,8 @@ $ ./utbot_server_restart.sh $PORT
 </details>
 
 ### Docker installation for various Linux distributions
+
+
 
 ## If you have Windows
 
@@ -101,7 +103,7 @@ sudo update-alternatives --config gcc
 </details>
 
 <details>
-  <summary>Install the UnitTestBot C/C++ server in your WSL2 container</summary>
+  <summary>Install the UnitTestBot C/C++ server</summary>
 
 1. Create the directory:
   ```bash
@@ -134,8 +136,8 @@ with the necessary permissions.
 <details>
   <summary>Start (restart) the UnitTestBot server</summary>
 
-* You can restart the UnitTestBot C/C++ server only. From the home directory of the "utbot" user in your WSL2 
-  container (check your directory path), run:
+* You can restart the UnitTestBot C/C++ server only. From the "utbot" user home directory in 
+  your WSL2 container (check your directory path), run:
   ```bash
   sudo ~/utbotcpp/utbot_distr/utbot_server_restart.sh
   ```
@@ -152,64 +154,56 @@ with the necessary permissions.
 
 ### Docker installation
 
-## If you have macOS
+Set up the [Docker Desktop WSL 2 backend](https://docs.docker.com/desktop/windows/wsl/) on Windows.
 
-*************************
+<details>
+    <summary>Create a Docker container with Ubuntu 20.04</summary>
 
-### Docker installation
-
-Create container
+1. Create a container:
 ```bash
 docker container create -i -t -p 5522:22 -p 5521:2121 --name utbot-test ubuntu:20.04 #5522 ssh port, 5521 utbot port
 docker start utbot-test
 ```
-
-Go into container
+2. Navigate to a container:
 ```bash
 docker exec -it utbot-test /bin/bash
 ```
-
-Install dependency
+3. Install the dependency:
 ```bash
 apt update && apt install sudo vim openssh-server unzip gcc-9 g++-9 make -y
 ```
-
-Create user
+4. Create a user:
 ```bash
 useradd -m utbot
 usermod -aG sudo utbot
 ```
-
-Set user password
+5. Set the user password:
 ```bash
 passwd utbot
 ```
-
-Set up ssh
+6. Set up SSH connection:
 ```bash
 service ssh start
 ```
-
-Exit from docker
+7. Exit Docker:
 ```bash
 exit
 ```
+</details>
 
-## Setup UTBotCpp
+<details>
+    <summary>Install the UnitTestBot server in a Docker container</summary>summary>
 
-Download archive from result of [github publish UTBot as an archive](https://github.com/UnitTestBot/UTBotCpp/actions/workflows/publish-utbot.yml)
-
-Copy archive to docker
+1. Download a ZIP archive with the release artifact (you can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases)) to your working directory.
+2. Copy the downloaded archive to the Docker container:
 ```bash
 scp -P 5522 utbot-dev-2022.7.198.zip utbot@127.0.0.1:/home/utbot/
 ```
-
-ssh into docker
+3. Establish SSH connection to a Docker container:
 ```bash
 ssh utbot@127.0.0.1 -p 5522
 ```
-
-Setup UTBotCpp
+4. Set up the UnitTestBot C/C++ server:
 ```bash
 chsh -s /bin/bash  #change sh to bash
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-9
@@ -218,5 +212,8 @@ unzip utbot-dev-2022.7.198.zip
 chmod +x unpack_and_run_utbot.sh
 ./unpack_and_run_utbot.sh
 ```
+</details>
 
-## Next same as [step-by-step](https://github.com/UnitTestBot/UTBotCpp/wiki/step-by-step)
+## If you have macOS
+
+### Docker installation
