@@ -1,9 +1,7 @@
 # Install the UnitTestBot C/C++ server
 
 To meet the [system requirements](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/system-requirements), choose one of the UnitTestBot C/C++ installation options and prepare the
-corresponding environment.
-
-For all options, you can install the server locally or remotely (on the other machine).
+corresponding environment. For all options, you can install the server locally or remotely (on the other machine).
 
 TOC
 
@@ -29,7 +27,10 @@ To run the UnitTestBot C/C++ server on the other port, navigate to the `utbot_di
 $ ./utbot_server_restart.sh $PORT
 ```
 Watch the UnitTestBot C/C++ server deployment demo (as well as mounting a simple C project):
+<details>
+  <summary>Watch demo</summary>
 ![serverInstallGif](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/gifs/serverInstall.gif)
+</details>
 
 ### Docker installation
 (for various Linux distributions)
@@ -49,7 +50,7 @@ it, if necessary.
 5. Enable virtualization via BIOS.
 
 <details>
-  <summary>Install WSL2 on you Windows 10 or Windows 11 machine:</summary>
+  <summary>Install WSL2 on you Windows 10 or Windows 11 machine</summary>
 
 1. Create an empty WSL2 container with Ubuntu 18.04 (you may need to run commands as administrator):
 
