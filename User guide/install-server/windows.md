@@ -122,7 +122,7 @@ Refer to the <a href="https://docs.docker.com/desktop/windows/wsl/">instructions
 
 1. Create a container:
 ```bash
-docker container create -i -t -p 5522:22 -p 5521:2121 --name utbot ubuntu:20.04 #5522 ssh port, 5521 utbot port
+docker container create -i -t -p 5522:22 -p 5521:2121 --name utbot ubuntu:20.04
 docker start utbot
 ```
 2. Navigate to a container:
@@ -158,7 +158,7 @@ exit
 1. Download a ZIP archive with the release artifact (you can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases)) to your working directory.
 2. Copy the downloaded archive to the Docker container:
 ```bash
-scp -P 5522 utbot-dev-2022.7.198.zip utbot@127.0.0.1:/home/utbot/
+scp -P 5522 utbot-release-2022.12.0.zip utbot@127.0.0.1:/home/utbot/
 ```
 3. Establish SSH connection to a Docker container:
 ```bash
@@ -169,7 +169,7 @@ ssh utbot@127.0.0.1 -p 5522
 chsh -s /bin/bash  #change sh to bash
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-9
 sudo update-alternatives --config gcc
-unzip utbot-dev-2022.7.198.zip
+unzip utbot-release-2022.12.0.zip
 chmod +x unpack_and_run_utbot.sh
 ./unpack_and_run_utbot.sh
 ```
