@@ -114,22 +114,20 @@ On a Windows machine, you can use Docker via WSL.
 <details>
     <summary>Set up the Docker Desktop WSL 2 backend</summary>
 
-
 Refer to the <a href="https://docs.docker.com/desktop/windows/wsl/">instructions</a> on how to set up the Docker Desktop WSL 2 backend on Windows.
 </details>
 
 <details>
     <summary>Create a Docker container with Ubuntu 20.04</summary>
 
-
 1. Create a container:
 ```bash
-docker container create -i -t -p 5522:22 -p 5521:2121 --name utbot-test ubuntu:20.04 #5522 ssh port, 5521 utbot port
-docker start utbot-test
+docker container create -i -t -p 5522:22 -p 5521:2121 --name utbot ubuntu:20.04 #5522 ssh port, 5521 utbot port
+docker start utbot
 ```
 2. Navigate to a container:
 ```bash
-docker exec -it utbot-test /bin/bash
+docker exec -it utbot /bin/bash
 ```
 3. Install the dependency:
 ```bash
@@ -156,7 +154,6 @@ exit
 
 <details>
     <summary>Install the UnitTestBot C/C++ server in a Docker container</summary>
-
 
 1. Download a ZIP archive with the release artifact (you can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases)) to your working directory.
 2. Copy the downloaded archive to the Docker container:
