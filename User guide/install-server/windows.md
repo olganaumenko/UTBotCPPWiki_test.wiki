@@ -175,4 +175,4 @@ chmod +x unpack_and_run_utbot.sh
 ```
 </details>
 
-Having installed the server, proceed to installing the client.
+Having installed the server, proceed to [installing the client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install_client).

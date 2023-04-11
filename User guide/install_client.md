@@ -1,7 +1,7 @@
 # Install the UnitTestBot C/C++ client
 
-To connect to the UnitTestBot C/C++ server you have already installed on your machine,
-choose one of the client interfaces:
+To connect to the UnitTestBot C/C++ server you have already [installed](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server) on your machine,
+choose one of the client interfaces and install it:
 
 * [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vs-code-plugin_draft)
 * [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-plugin-draft)

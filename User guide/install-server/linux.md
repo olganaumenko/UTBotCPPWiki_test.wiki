@@ -26,4 +26,4 @@ $ ./utbot_server_restart.sh $PORT
 ## Docker installation for various Linux distributions
 
 
-Having installed the server, proceed to installing the client.
+Having installed the server, proceed to [installing the client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install_client).
