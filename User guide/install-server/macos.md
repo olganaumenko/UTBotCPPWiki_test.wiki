@@ -1,4 +1,4 @@
-# Install UnitTestBot C/C++ server:</br>if you have macOS
+# Install UnitTestBot C/C++ server: if you have macOS
 
 ## Docker installation
 
@@ -69,3 +69,4 @@ chmod +x unpack_and_run_utbot.sh
 ```
 </details>
 
+Having installed the server, proceed to installing the client.

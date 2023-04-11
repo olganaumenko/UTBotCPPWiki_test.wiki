@@ -26,3 +26,4 @@ $ ./utbot_server_restart.sh $PORT
 ## Docker installation for various Linux distributions
 
 
+Having installed the server, proceed to installing the client.

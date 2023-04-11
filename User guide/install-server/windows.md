@@ -174,3 +174,5 @@ chmod +x unpack_and_run_utbot.sh
 ./unpack_and_run_utbot.sh
 ```
 </details>
+
+Having installed the server, proceed to installing the client.
