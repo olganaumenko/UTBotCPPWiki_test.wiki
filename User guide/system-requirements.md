@@ -24,4 +24,4 @@ To install UnitTestBot C/C++ server, you need Ubuntu 18.04–20.04.
 You can install UnitTestBot C/C++ plugin for these IDEs:
 
 * [Visual Studio Code](https://code.visualstudio.com/Download) 1.50 or later
-* [CLion](https://www.jetbrains.com/clion/download/#section=windows) 2021.3 or later
+* [CLion](https://www.jetbrains.com/clion/download/#section=windows) 2021.3–2022.*
