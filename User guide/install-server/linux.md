@@ -3,7 +3,7 @@
 To install UnitTestBot C/C++ server, you need Ubuntu 18.04–20.04.
 
 If you already have Ubuntu 18.04–20.04, you can 
-[install UnitTestBot C/C++ server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu) 
+[install the UnitTestBot C/C++ server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu) 
 right on your OS.
 
 If you want to use Docker with your Ubuntu 18.04–20.04, or you have other Linux distribution:
