@@ -1,10 +1,10 @@
-# Set up Docker for your OS and run a container with Ubuntu 18.04
+# Set up Docker and run a container with Ubuntu 18.04
 
-To set up Docker, follow the instructions for your OS:
+To install Docker Desktop, follow the instructions for your OS:
 
-* [Install Docker Desktop on Linux](https://docs.docker.com/desktop/install/linux-install/)
-* [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/)
-* [Install Docker Desktop on Mac](https://docs.docker.com/desktop/install/mac-install/)
+* [Linux](https://docs.docker.com/desktop/install/linux-install/)
+* [Windows](https://docs.docker.com/desktop/install/windows-install/)
+* [macOS](https://docs.docker.com/desktop/install/mac-install/)
 
 To run a Docker container with Ubuntu 18.04:
 
