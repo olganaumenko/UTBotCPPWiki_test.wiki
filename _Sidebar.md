@@ -15,7 +15,7 @@
 * [if you have Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/windows)
 * [if you have macOS](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/macos)
 
-## 3 – [Install the UnitTestBot client:](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install_client)
+## 3 – [Install the UnitTestBot client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install_client)
 
 ### 3a – [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vs-code-plugin_draft)
 

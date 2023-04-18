@@ -6,7 +6,7 @@ UnitTestBot C/C++ is a user-friendly wrapper over the enhanced [KLEE](http://kle
 
 The KLEE engine is built on top of the LLVM compiler infrastructure and can automatically generate inputs for C code 
 unit testing. While it is a well-developed and maintained tool, it requires environment preparation, preprocessing, 
-and afterwork being far from a “one-click” solution.
+and afterwork.
 
 UnitTestBot C/C++ automates all these stages and provides users with a step-by-step wizard UI. 
 
@@ -17,7 +17,7 @@ and a particular solver. The other version of the necessary utility may be insta
 machine — it may cause a version conflict: one cannot use different LLVM or compiler versions in a one-machine configuration.
 
 We implemented UnitTestBot C/C++ based on a client-server model: it is a separate server where UnitTestBot C/C++ 
-deploys the necessary _toolchain_ and performs the _resource-consuming operations_.</br>The 
+deploys the necessary _toolchain_ and performs the _resource-consuming operations_. The 
 server may be local or remote, if necessary.
 
 ## Make sure you can build your project

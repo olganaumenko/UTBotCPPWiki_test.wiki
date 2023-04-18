@@ -10,6 +10,6 @@ choose one of the client interfaces and install it:
 
 UnitTestBot C/C++ server and client can be installed on the same or on different machines:
 * If the UnitTestBot C/C++ server and the Visual Studio Code plugin are installed on different machines, or the 
-server is installed via Docker, you have to install the [SFTP plugin](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp).
+server is installed via Docker, you have to use the [SFTP plugin](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp).
 * If the UnitTestBot C/C++ server and the CLion plugin are installed on different machines, or the server is
 installed via Docker, you have to use the [Deployment](https://www.jetbrains.com/help/clion/deploying-applications.html) feature.
