@@ -26,13 +26,13 @@ You can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/r
   sudo chmod +x unpack_and_run_utbot.sh && ./unpack_and_run_utbot.sh
   ```
 
-To restart the server:
+To **restart** the server:
   ```bash
   sudo ~/utbotcpp/utbot_distr/utbot_server_restart.sh
   ```
-To kill the server, use `kill $pid`.
+To **kill** the server, use `kill $pid`.
 
-To run the UnitTestBot C/C++ server on the other port, navigate to the `utbot_distr` directory and run the script:
+To **run** the UnitTestBot C/C++ server **on the other port**, navigate to the `utbot_distr` directory and run the script:
 ```sh
 $ ./utbot_server_restart.sh $PORT
 ```
