@@ -1,6 +1,6 @@
 # Install UnitTestBot C/C++ server: if you have Windows
 
-To install UnitTestBot C/C++ server, you need Ubuntu 18.04–20.04.
+To install the UnitTestBot C/C++ server, you need Ubuntu 18.04–20.04.
 If you have a Windows machine, you have two options.
 
 To use Windows Subsystem for Linux (WSL):

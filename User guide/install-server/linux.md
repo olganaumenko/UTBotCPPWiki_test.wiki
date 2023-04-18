@@ -1,6 +1,6 @@
 # Install UnitTestBot C/C++ server: if you have Linux
 
-To install UnitTestBot C/C++ server, you need Ubuntu 18.04–20.04.
+To install the UnitTestBot C/C++ server, you need Ubuntu 18.04–20.04.
 
 If you already have Ubuntu 18.04–20.04, you can 
 [install the UnitTestBot C/C++ server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu) 
