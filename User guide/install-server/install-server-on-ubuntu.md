@@ -1,7 +1,7 @@
 # Install UnitTestBot C/C++ server on Ubuntu 18.04–20.04
 
-Whether you have Ubuntu 18.04–20.04 on your computer, in WSL or a Docker container, follow the instructions to 
-install the UnitTestBot C/C++ server.
+Whether you have Ubuntu 18.04–20.04 on your computer, Ubuntu 18.04 in WSL or a Docker container, follow the 
+instructions to install the UnitTestBot C/C++ server.
 
 1. Create a directory:
   ```bash
@@ -25,7 +25,6 @@ You can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/r
   ```bash
   sudo chmod +x unpack_and_run_utbot.sh && ./unpack_and_run_utbot.sh
   ```
-
 
 To restart the server:
   ```bash
