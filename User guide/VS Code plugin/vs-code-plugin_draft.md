@@ -1,12 +1,12 @@
 # Visual Studio Code plugin
 
-* [Install the SFTP plugin (check if you need it)]()
+* [Install the SFTP plugin (if you need it)]()
 * [Install the UnitTestBot C/C++ plugin]()
 * [Generate tests with default configuration]()
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
-## Install the SFTP plugin (check if you need it)
+## Install the SFTP plugin (if you need it)
 
 If the UnitTestBot C/C++ server and the Visual Studio Code plugin are installed on different machines, or the
 server is installed via Docker, you need the [SFTP plugin](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp) for your Visual Studio Code.

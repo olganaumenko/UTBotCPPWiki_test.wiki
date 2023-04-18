@@ -7,6 +7,12 @@
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
+
+If the UnitTestBot C/C++ server and the CLion plugin are installed on different machines, or the server is
+  installed via Docker, you have to use the [Deployment](https://www.jetbrains.com/help/clion/deploying-applications.html) feature.
+
+
+
 Step by step guide on how to get started with CLion plugin for UTBot.
 
 This guide assumes you have already installed and ran server, and also you have installed CLion plugin.
