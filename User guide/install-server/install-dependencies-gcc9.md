@@ -1,6 +1,6 @@
 # Install dependencies and GCC9
 
-In your WSL or Docker container, install the required dependencies and the compiler:
+In your WSL or a Docker container, install the required dependencies and the compiler:
 ```bash
 apt update && apt install sudo vim openssh-server unzip gcc-9 g++-9 make -y
 ```
