@@ -3,8 +3,8 @@
 ## Processor architecture
 
 | Supported | Not supported |
-|------|---------------|
-| x64  |      ARM      |
+|-----------|---------------|
+| x64       | x86, ARM      |
 
 ## Operating system
 
