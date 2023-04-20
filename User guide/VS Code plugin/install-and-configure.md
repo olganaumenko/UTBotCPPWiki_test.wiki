@@ -86,7 +86,7 @@ If the UnitTestBot C/C++ server and the client are installed **on different mach
 	* **SFTP port:** `5522`
 	* **Project Path On Server:** the path to your project on the server host
 	* **Build Directory:** `build`
-	* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`
+	* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br><br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`</br>
 
 Follow the default procedure — press **Next** until configuration is complete.
 The UnitTestBot C/C++ plugin builds and configures the project under test automatically — see notifications.
