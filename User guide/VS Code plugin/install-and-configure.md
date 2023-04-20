@@ -7,7 +7,7 @@
     * [On the same machine or via WSL](#on-the-same-machine-or-via-wsl)
     * [On different machines or via Docker](#on-different-machines-or-via-docker)
       * [Configure the SFTP connection](#configure-the-sftp-connection-)
-      * [Configure the initial UnitTestBot C/C++ setup](#configure-the-initial-unittestbot-cc-setup-)
+      * [Perform the initial UnitTestBot C/C++ setup](#configure-the-initial-unittestbot-cc-setup-)
 <!-- TOC -->
 
 ## Install the plugin
@@ -75,7 +75,7 @@ If the UnitTestBot C/C++ server and the client are installed **on different mach
 }
 ``` 
 
-#### Configure the initial UnitTestBot C/C++ setup
+#### Perform the initial UnitTestBot C/C++ setup
 
 1. Go to **View** > **Command Palette...** and enter _"Run UTBot: Quickstart Wizard"_.
 2. Clear the **Default server configuration on localhost (or WSL2)** checkbox.
