@@ -6,7 +6,7 @@
   * [Configure the plugin using _UTBot: Quickstart_ wizard](#configure-the-plugin-using-utbot-quickstart-wizard)
     * [On the same machine or via WSL](#on-the-same-machine-or-via-wsl)
     * [On different machines or via Docker](#on-different-machines-or-via-docker)
-      * [Configure the SFTP connection](#configure-the-sftp-connection-)
+      * [Configure SFTP connection](#configure-sftp-connection-)
       * [Perform the initial UnitTestBot C/C++ setup](#configure-the-initial-unittestbot-cc-setup-)
 <!-- TOC -->
 
@@ -38,7 +38,8 @@ Choose one of two paths in the wizard to start using UnitTestBot C/C++.
 ### On the same machine or via WSL
 
 If the UnitTestBot C/C++ server and the client are installed **on the same machine**, or the server is installed
-**via WSL**, make sure the **Default server configuration on localhost (or WSL2)** checkbox is selected.
+**via WSL** (without using Docker), make sure the **Default server configuration on localhost (or WSL2)** checkbox is 
+selected.
 
 The default settings are:
 * **Host:** `localhost`
@@ -46,7 +47,7 @@ The default settings are:
 * **SFTP port:** not used
 * **Project Path On Server:** autofilled
 * **Build Directory:** `build`
-* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`
+* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br><br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`</br>
 
 Follow the default procedure — press **Next** until configuration is complete.
 
@@ -55,7 +56,7 @@ Follow the default procedure — press **Next** until configuration is complete.
 If the UnitTestBot C/C++ server and the client are installed **on different machines**, or the server is installed
 **via Docker**, you need to sync files within a local directory to a remote server directory using SSH protocol.
 
-#### Configure the SFTP connection
+#### Configure SFTP connection
 
 1. Install the [SFTP plugin](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp) for your Visual Studio Code.
 2. Go to **View** > **Command Palette...** and enter _SFTP: config_. Enter your values in `sftp.json`:
@@ -63,7 +64,7 @@ If the UnitTestBot C/C++ server and the client are installed **on different mach
 ```json 
 {
    "name": "UTBot Server",
-   "host": "XXXuser", // your host name
+   "host": "user", // your host name
    "protocol": "sftp",
    "port": 5522,
    "username": "utbot",
