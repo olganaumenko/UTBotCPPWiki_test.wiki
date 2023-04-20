@@ -17,10 +17,10 @@
 
 ## 3 – [Install the UnitTestBot client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install_client)
 
-### 3a – [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vs-code-plugin_draft)
+### 3a – [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vs-code-plugin_overall)
 
-* [Install or update plugin]()
-* [Generate tests with default configuration]()
+* [Install and configure the plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-and-configure)
+* [Generate tests with default configuration](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/generate-tests)
 * [Fine-tune test generation]()
 * [Get use of test results]()
 
