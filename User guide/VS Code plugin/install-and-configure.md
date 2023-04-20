@@ -6,8 +6,8 @@
   * [Configure the plugin using _UTBot: Quickstart_ wizard](#configure-the-plugin-using-utbot-quickstart-wizard)
     * [On the same machine or via WSL](#on-the-same-machine-or-via-wsl)
     * [On different machines or via Docker](#on-different-machines-or-via-docker)
-      * [Configure SFTP connection](#configure-sftp-connection-)
-      * [Perform the initial UnitTestBot C/C++ setup](#configure-the-initial-unittestbot-cc-setup-)
+      * [Configure an SFTP connection](#configure-an-sftp-connection)
+      * [Perform the initial UnitTestBot C/C++ setup](#perform-the-initial-unittestbot-cc-setup)
 <!-- TOC -->
 
 ## Install the plugin
@@ -56,7 +56,7 @@ Follow the default procedure — press **Next** until configuration is complete.
 If the UnitTestBot C/C++ server and the client are installed **on different machines**, or the server is installed
 **via Docker**, you need to sync files within a local directory to a remote server directory using SSH protocol.
 
-#### Configure SFTP connection
+#### Configure an SFTP connection
 
 1. Install the [SFTP plugin](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp) for your Visual Studio Code.
 2. Go to **View** > **Command Palette...** and enter _SFTP: config_. Enter your values in `sftp.json`:
