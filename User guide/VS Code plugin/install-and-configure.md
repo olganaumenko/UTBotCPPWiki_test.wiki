@@ -59,8 +59,7 @@ Configure the SFTP connection:
    "port": 5522,
    "username": "utbot",
    "password": "utbot",
-   "remotePath": "/mnt/c/Users/user/utbot-example/c-example/", // in your Docker, find the path to the project
-  // you want to generate tests for
+   "remotePath": "/mnt/c/Users/user/utbot-example/c-example/", // the path to your project on the server host
    "uploadOnSave": true,
    "useTempFile": false,
    "openSsh": false
