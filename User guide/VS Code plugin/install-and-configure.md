@@ -84,7 +84,7 @@ If the UnitTestBot C/C++ server and the client are installed **on different mach
 	* **Host:** your host name
 	* **GRPC port:** `2121`
 	* **SFTP port:** `5522`
-	* **Project Path On Server:** in your Docker, find the path to the project you want to generate tests for
+	* **Project Path On Server:** the path to your project on the server host
 	* **Build Directory:** `build`
 	* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`
 
