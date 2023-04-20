@@ -25,7 +25,7 @@ To start using UnitTestBot C/C++, follow the wizard:
 The UnitTestBot C/C++ server and the client can be installed on the same or on different machines. WSL and Docker
 also behave differently: WSL automatically forwards the source paths to the server host,
 while Docker requires establishing SSH connection.
-Choose one of two paths in the wizard to start using UnitTestBot C/C++:
+Choose one of two paths in the wizard to start using UnitTestBot C/C++.
 
 ### On the same machine or via WSL
 
@@ -53,17 +53,17 @@ Configure the SFTP connection:
 
 ```json 
 {
-   * "name": "UTBot Server",
-   * "host": "XXXuser" // your host name,
-   * "protocol": "sftp",
-   * "port": 5522,
-   * "username": "utbot",
-   * "password": "utbot",
-   * "remotePath": "/mnt/c/Users/user/utbot-example/c-example/" // in your Docker, find the path to the project you 
-                                                                // want to generate tests for,
-   * "uploadOnSave": true,
-   * "useTempFile": false,
-   * "openSsh": false
+   "name": "UTBot Server",
+   "host": "XXXuser", // your host name
+   "protocol": "sftp",
+   "port": 5522,
+   "username": "utbot",
+   "password": "utbot",
+   "remotePath": "/mnt/c/Users/user/utbot-example/c-example/", // in your Docker, find the path to the project
+  // you want to generate tests for
+   "uploadOnSave": true,
+   "useTempFile": false,
+   "openSsh": false
 }
 ``` 
 
