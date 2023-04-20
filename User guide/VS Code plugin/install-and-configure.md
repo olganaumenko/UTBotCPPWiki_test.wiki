@@ -6,8 +6,8 @@
   * [Configure the plugin using _UTBot: Quickstart_ wizard](#configure-the-plugin-using-utbot-quickstart-wizard)
     * [On the same machine or via WSL](#on-the-same-machine-or-via-wsl)
     * [On different machines or via Docker](#on-different-machines-or-via-docker)
-      * [Configure the SFTP connection:](#configure-the-sftp-connection-)
-      * [Configure the initial UnitTestBot C/C++ setup:](#configure-the-initial-unittestbot-cc-setup-)
+      * [Configure the SFTP connection](#configure-the-sftp-connection-)
+      * [Configure the initial UnitTestBot C/C++ setup](#configure-the-initial-unittestbot-cc-setup-)
 <!-- TOC -->
 
 ## Install the plugin
