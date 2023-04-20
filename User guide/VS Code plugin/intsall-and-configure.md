@@ -1,0 +1,84 @@
+# Install and configure the UnitTestBot C/C++ plugin
+
+
+
+## Install the plugin
+
+To install the plugin from the VSIX file:
+
+1. Download a ZIP archive with the release artifact. You can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases). Unarchive this ZIP file.
+2. In your Visual Studio Code, go to **File** > **Preferences** > **Extensions** and select **Views and More Actions...**.
+   Select **Install from VSIX**.
+3. In the folder with the unarchived files from the release artifact, select the `utbot_plugin.vsix` file and press
+   **Install**.
+
+Now the UnitTestBot C/C++ plugin is displayed in **File** > **Preferences** > **Extensions** > **Installed**.
+
+## Configure the plugin using _UTBot: Quickstart_ wizard
+
+To start using UnitTestBot C/C++, follow the wizard:
+
+* The wizard opens _automatically_, if you use UnitTestBot C/C++ for your project under test for the first time.
+* To open the wizard _on demand_, go to **View** > **Command Palette...** and enter _"Run UTBot: Quickstart Wizard"_.
+  Click on it.
+
+The UnitTestBot C/C++ server and the client can be installed on the same or on different machines. WSL and Docker
+also behave differently: WSL automatically forwards the source paths to the server host,
+while Docker requires establishing SSH connection.
+Choose one of two paths in the wizard to start using UnitTestBot C/C++:
+
+### On the same machine or via WSL
+
+If the UnitTestBot C/C++ server and the client are installed **on the same machine**, or the server is installed
+**via WSL**, make sure the **Default server configuration on localhost (or WSL2)** checkbox is selected.
+
+The default settings are:
+* **Host:** `localhost`
+* **GRPC port:** `2121`
+* **SFTP port:** not used
+* **Project Path On Server:** autofilled
+* **Build Directory:** `build`
+* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`
+
+Follow the default procedure — press **Next** until configuration is complete.
+
+### On different machines or via Docker
+
+If the UnitTestBot C/C++ server and the client are installed **on different machines**, or the server is installed
+**via Docker**, you need to sync files within a local directory to a remote server directory using SSH protocol.
+
+Configure the SFTP connection:
+1. Install the [SFTP plugin](https://marketplace.visualstudio.com/items?itemName=liximomo.sftp) for your Visual Studio Code.
+2. Go to **View** > **Command Palette...** and enter _SFTP: config_. Enter your values in `sftp.json`:
+
+```json 
+{
+   * "name": "UTBot Server",
+   * "host": "XXXuser" // your host name,
+   * "protocol": "sftp",
+   * "port": 5522,
+   * "username": "utbot",
+   * "password": "utbot",
+   * "remotePath": "/mnt/c/Users/user/utbot-example/c-example/" // in your Docker, find the path to the project you 
+                                                                // want to generate tests for,
+   * "uploadOnSave": true,
+   * "useTempFile": false,
+   * "openSsh": false
+}
+``` 
+
+Configure the initial UnitTestBot C/C++ setup:
+
+3. Go to **View** > **Command Palette...** and enter _"Run UTBot: Quickstart Wizard"_.
+4. Clear the **Default server configuration on localhost (or WSL2)** checkbox.
+5. Enter your values in the setting fields — the same as in `sftp.json`:
+
+	* **Host:** your host name
+	* **GRPC port:** `2121`
+	* **SFTP port:** `5522`
+	* **Project Path On Server:** in your Docker, find the path to the project you want to generate tests for
+	* **Build Directory:** `build`
+	* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`
+
+Follow the default procedure — press **Next** until configuration is complete.
+The UnitTestBot C/C++ plugin builds and configures the project under test automatically — see notifications.
