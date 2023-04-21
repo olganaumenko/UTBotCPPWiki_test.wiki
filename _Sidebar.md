@@ -21,7 +21,7 @@
 
 * [Install and configure the plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-and-configure)
 * [Generate tests with default configuration](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/generate-tests)
-* [Fine-tune test generation]()
+* [Fine-tune test generation](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/fine-tune)
 * [Get use of test results]()
 
 ### 3b – [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-plugin-draft)
