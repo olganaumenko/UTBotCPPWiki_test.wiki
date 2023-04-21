@@ -55,7 +55,7 @@ triggers the engine to terminate test execution.
 > UnitTestBot C/C++ cannot solve NP-hard problems, so do not use this feature on hash functions. Set up a 
 > condition (an equation or inequation) the target output should satisfy: choose a proper operator (in C syntax) and insert a value (constants supported only).
 
-You can also find all these commands using **Command Palette...**: go to **View** > **Command Palette...** and 
+All these commands are available via **Command Palette...**: go to **View** > **Command Palette...** and 
 enter _UTBot: Generate Tests_.
 
 _Note:_ it may take time to analyze a big project. If the message in the notification area (lower right) stays active, 
