@@ -1,28 +1,18 @@
-<!---
-name: VS Code Extension Settings
-route: /docs/cpp/usage/vscode-extension-settings
-parent: Documentation
-menu: Usage
-description: UnitTestBot extension for VSCode provides flexibility in its configuration via settings. The extension can be adjust as you please and this page gives a detailed description of all available settings. 
---->
+# Fine-tune test generation
 
-# VS Code Extension Settings
+Go to **File** > **Preferences** > **Settings** and navigate to **Extensions** > **UnitTestBot**.
 
-UnitTestBot extension for VSCode provides flexibility in its configuration. Extension settings might be accessed as
-follows: `File > Preferences > Settings  (or Ctrl + ,)`, then navigate to `Extensions > UnitTestBot`.
-
-In case you are looking for some specific setting(s), search bar might be used.
-
-![settingsGif](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/gifs/settings.gif)
-
-For convenience, all the settings are divided into the following groups:
-
+All the settings are organized into groups:
+* Advanced
 * Deployment
 * Paths
-* Generation
 * Stubs
+* Tests Generation
 * Visual
-* Advanced
+
+settings.json
+
+
 
 ## Deployment
 
@@ -223,14 +213,6 @@ option can be used if some of the generated tests force the user code to hang; i
 case, [Run All Tests and Show Coverage](run-generated-tests) option will also hang. However, if the timeout for test is
 specified, hanging tests will be cancelled silently and the coverage will be shown. Set to `0` to disable it.
 
-
-<!---
-name: Formatting Tests
-route: /docs/cpp/usage/format-tests
-parent: Documentation
-menu: Usage
-description: Generated tests can be formatted in 'one-line' or in a more verbose form. The formatting settings can be set in Visual Studio Code Settings. 
---->
 
 # Formatting Tests
 

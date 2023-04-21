@@ -60,4 +60,4 @@ enter _UTBot: Generate Tests_.
 
 _Note:_ it may take time to analyze a big project. If the message in the notification area (lower right) stays active, 
 analysis is still in progress. Once it is completed, the `tests` folder appears in your project folder in 
-**Explorer**: the test names look like `test_%filename%.cpp`.
+**Explorer**: test names look like `test_%filename%.cpp`.
