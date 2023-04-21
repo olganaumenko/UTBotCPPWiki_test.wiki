@@ -26,13 +26,13 @@ Now the UnitTestBot C/C++ plugin is displayed in **File** > **Preferences** > **
 
 To start using UnitTestBot C/C++, follow the wizard:
 
-* The wizard opens _automatically_, if you use UnitTestBot C/C++ for your project under test for the first time.
-* To open the wizard _on demand_, go to **View** > **Command Palette...** and enter _"Run UTBot: Quickstart Wizard"_.
+* The wizard opens _automatically_, if you use UnitTestBot C/C++ for your project for the first time.
+* To open the wizard _on demand_, go to **View** > **Command Palette...** and enter _Run UTBot: Quickstart Wizard_.
   Click on it.
 
 The UnitTestBot C/C++ server and the client can be installed on the same or on different machines. WSL and Docker
 also behave differently: WSL automatically forwards the source paths to the server host,
-while Docker requires establishing SSH connection.
+while Docker requires establishing an SSH connection.
 Choose one of two paths in the wizard to start using UnitTestBot C/C++.
 
 ### On the same machine or via WSL
@@ -78,7 +78,7 @@ _via Docker_, you need to sync files within a local directory to a remote server
 
 #### Perform the initial UnitTestBot C/C++ setup
 
-1. Go to **View** > **Command Palette...** and enter _"Run UTBot: Quickstart Wizard"_.
+1. Go to **View** > **Command Palette...** and enter _Run UTBot: Quickstart Wizard_.
 2. Clear the **Default server configuration on localhost (or WSL2)** checkbox.
 3. Enter your values in the setting fields — the same as in `sftp.json`:
 

@@ -144,9 +144,9 @@ otherwise the tests are generated in a simpler form and take less space (lines o
 
 **JSON identifier**: `unittestbot.testsGeneration.errorMode`.
 
- Values are selected from the DropDownList and affect the generation of error tests:
- * `Failing` error tests fail then run.
- * `Passing` error tests pass checks, by wrapping function calls with `EXPECT_ANY_THROW` and `ASSERT_DEATH`
+Values are selected from the DropDownList and affect the generation of error tests:
+* `Failing` error tests fail then run.
+* `Passing` error tests pass checks, by wrapping function calls with `EXPECT_ANY_THROW` and `ASSERT_DEATH`
 
 
 ## Stubs
@@ -222,3 +222,42 @@ Maximum time (in seconds) allowed for a single test being run. After that, the t
 option can be used if some of the generated tests force the user code to hang; in such a
 case, [Run All Tests and Show Coverage](run-generated-tests) option will also hang. However, if the timeout for test is
 specified, hanging tests will be cancelled silently and the coverage will be shown. Set to `0` to disable it.
+
+
+<!---
+name: Formatting Tests
+route: /docs/cpp/usage/format-tests
+parent: Documentation
+menu: Usage
+description: Generated tests can be formatted in 'one-line' or in a more verbose form. The formatting settings can be set in Visual Studio Code Settings. 
+--->
+
+# Formatting Tests
+
+UnitTestBot supports two formatting styles for generated tests:
+
+* **Short form**: so-called "one-liners", concise checks that are suitable for utility functions with many branches to
+  cover;
+* **Verbose form**: parameters declarations, expected and actual values, the function call are placed on separated
+  lines (aka "Five Rules Standard"). Tests are easy to read and understand, but they occupy much more space in the code
+  editor.
+
+> ✔️ **Statusbar**
+>
+>    You can **switch** between modes using the corresponding control in the VS Code Statusbar.
+
+> ✔️ **Independent formatting**
+>
+>    You can use different formatting for different files, it's not necessary to use the same style for all the source files in your project.
+
+Below we attach the screenshots that show how the same tests look when they are generated with (and without) verbose
+mode.
+
+* **Verbose**
+  ![verboseImg](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/images/verbose.png)
+
+* **Short**
+  ![shortImg](https://github.com/UnitTestBot/unittestbot.github.io/raw/source/resources/images/short.png)
+
+
+
