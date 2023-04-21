@@ -37,8 +37,8 @@ Choose one of two paths in the wizard to start using UnitTestBot C/C++.
 
 ### On the same machine or via WSL
 
-If the UnitTestBot C/C++ server and the client are installed **on the same machine**, or the server is installed
-**via WSL** (without using Docker), make sure the **Default server configuration on localhost (or WSL2)** checkbox is 
+If the UnitTestBot C/C++ server and the client are installed _on the same machine_, or the server is installed
+_via WSL_ (without using Docker), make sure the **Default server configuration on localhost (or WSL2)** checkbox is 
 selected.
 
 The default settings are:
@@ -53,8 +53,8 @@ Follow the default procedure — press **Next** until configuration is complete.
 
 ### On different machines or via Docker
 
-If the UnitTestBot C/C++ server and the client are installed **on different machines**, or the server is installed
-**via Docker**, you need to sync files within a local directory to a remote server directory using SSH protocol.
+If the UnitTestBot C/C++ server and the client are installed _on different machines_, or the server is installed
+_via Docker_, you need to sync files within a local directory to a remote server directory using SSH protocol.
 
 #### Configure an SFTP connection
 
