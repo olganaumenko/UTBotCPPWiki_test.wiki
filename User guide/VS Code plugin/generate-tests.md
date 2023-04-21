@@ -52,10 +52,8 @@ In the **Editor**, place the caret at the function body. Right-click, scroll dow
 triggers the engine to terminate test execution.
 
 - **with Prompted Result**
-> When you want to generate tests with the prompted result, remember that UnitTestBot C/C++ cannot solve NP-hard
-problems, so it is meaningless to use this feature on hash functions, for example. Set up a condition (an equation
-or inequation) the target output should satisfy: choose a proper operator (in C syntax) and insert a value (constants
-supported only).
+> UnitTestBot C/C++ cannot solve NP-hard problems, so do not use this feature on hash functions. Set up a 
+> condition (an equation or inequation) the target output should satisfy: choose a proper operator (in C syntax) and insert a value (constants supported only).
 
 You can also find all these commands using **Command Palette...**: go to **View** > **Command Palette...** and 
 enter _UTBot: Generate Tests_.
