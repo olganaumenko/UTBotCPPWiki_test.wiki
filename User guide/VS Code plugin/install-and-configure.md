@@ -1,7 +1,6 @@
 # Install and configure the UnitTestBot C/C++ plugin
 
 <!-- TOC -->
-* [Install and configure the UnitTestBot C/C++ plugin](#install-and-configure-the-unittestbot-cc-plugin)
   * [Install the plugin](#install-the-plugin)
   * [Configure the plugin using _UTBot: Quickstart_ wizard](#configure-the-plugin-using-utbot-quickstart-wizard)
     * [On the same machine or via WSL](#on-the-same-machine-or-via-wsl)

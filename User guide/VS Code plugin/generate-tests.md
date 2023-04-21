@@ -4,6 +4,12 @@ Try UnitTestBot C/C++ on a simple example project (e.g.,
 [c-example](https://github.com/UnitTestBot/UTBotCpp/tree/main/integration-tests/c-example)) or go ahead and apply
 the tool to your real-life code.
 
+<!-- TOC -->
+  * [Open the project](#open-the-project)
+  * [Build and configure your project](#build-and-configure-your-project)
+  * [Generate tests](#generate-tests)
+<!-- TOC -->
+
 ## Open the project
 
 Go to **File** > **Open Folder** and select the one containing the project to generate tests for.
