@@ -42,7 +42,7 @@ selected.
 
 The default settings are:
 * **Host:** `localhost`
-* **GRPC port:** `2121`
+* **gRPC port:** `2121`
 * **SFTP port:** not used
 * **Project Path On Server:** autofilled
 * **Build Directory:** `build`
@@ -82,7 +82,7 @@ _via Docker_, you need to sync files within a local directory to a remote server
 3. Enter your values in the setting fields — the same as in `sftp.json`:
 
 	* **Host:** your host name
-	* **GRPC port:** `2121`
+	* **gRPC port:** `2121`
 	* **SFTP port:** `5522`
 	* **Project Path On Server:** the path to your project on the server host
 	* **Build Directory:** `build`

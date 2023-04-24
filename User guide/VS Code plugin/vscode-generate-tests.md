@@ -1,8 +1,9 @@
 # Generate tests with default configuration
 
-Try UnitTestBot C/C++ on a simple example project (e.g.,
-[c-example](https://github.com/UnitTestBot/UTBotCpp/tree/main/integration-tests/c-example)) or go ahead and apply
-the tool to your real-life code.
+Make sure the UnitTestBot C/C++ client is connected to the server, and try UnitTestBot C/C++ on a simple example 
+project (e.g.,
+[c-example](https://github.com/UnitTestBot/UTBotCpp/tree/main/integration-tests/c-example)) 
+or go ahead and apply the tool to your real-life code.
 
 <!-- TOC -->
   * [Open the project](#open-the-project)
@@ -42,7 +43,7 @@ In the **Editor**, place the caret at the function body. Right-click, scroll dow
 > You can generate tests for `'*.c'` files.
 
 - **for Current Function**
-> Only public functions (declared in a corresponding header file) are considered as targets for tests.
+> Only public functions (declared in a corresponding header file) are considered as test targets.
 
 - **for Current Line**
 > You can generate tests that cover a specific line.
