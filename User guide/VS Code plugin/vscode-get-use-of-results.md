@@ -13,7 +13,7 @@ Test are grouped into _regression_ or _error_ regions with the passing or failin
 
 Test structure follows the [Google Test format](http://google.github.io/googletest/gmock_for_dummies.html).
 
-According to settings, they may have short or verbose descriptions.
+According to settings, they may have short or verbose descriptions:
 * Short descriptions are concise checks suitable for utility functions with many branches to cover.
 * Verbose descriptions include parameter declarations, expected and actual values, and the function call.
 
@@ -22,7 +22,7 @@ According to settings, they may have short or verbose descriptions.
 To run _the given test_ right from the **Editor**, use a `Run Test With Coverage` CodeLens above it.
 
 To run _all the tests in the file_, use a `Run Tests With Coverage` CodeLens located above `namespace UTBot`.
-You can also call the command `Run All Tests and Show Coverage`.
+You can also call the `Run All Tests and Show Coverage` command.
 
 After the test run, the line coverage information appears in the Visual Studio Code gutter near the source code:
 * green — covered
