@@ -1,4 +1,4 @@
-# create and run a Docker container
+# Install Docker in WSL
 
 Having installed WSL on your computer, prepare for creating a Docker container:
 
