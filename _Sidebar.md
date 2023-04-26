@@ -24,12 +24,12 @@
 * [Fine-tune test generation](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vscode-fine-tune)
 * [Get use of test results](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vscode-get-use-of-results)
 
-### 3b – [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-plugin-draft)
+### 3b – [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-overall)
 
-* [Install or update plugin]()
-* [Generate tests with default configuration]()
-* [Fine-tune test generation]()
-* [Get use of test results]()
+* [Install and configure the plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-install-and-configure)
+* [Generate tests with default configuration](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-generate-tests)
+* [Fine-tune test generation](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-fine-tune)
+* [Get use of test results](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-get-use-of-results)
 
 ### 3c – [Command-line interface](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cli-draft)
 
