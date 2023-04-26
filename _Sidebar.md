@@ -12,8 +12,23 @@
 ## 2 – [Install the UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
 
 * [if you have Linux](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/linux)
+   * [Set up Docker and run a container with Ubuntu 18.04](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
+   * [Install the required dependencies and the compiler](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
+   * [Install the UnitTestBot C/C++ server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
 * [if you have Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/windows)
+   * To use Windows Subsystem for Linux (WSL):
+      * [Set up WSL with Ubuntu 18.04](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
+      * [Install the required dependencies and the compiler](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
+      * [Install the UnitTestBot C/C++ server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
+   * To use Docker via WSL:
+      * [Set up WSL with Ubuntu 18.04](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
+      * [Set up Docker on WSL and run a container with Ubuntu 18.04](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
+      * [Install the required dependencies and the compiler](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
+      * [Install the UnitTestBot C/C++ server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
 * [if you have macOS](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/macos)
+   * [Set up Docker and run a container with Ubuntu 18.04](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
+   * [Install the required dependencies and the compiler](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
+   * [Install the UnitTestBot C/C++ server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
 
 ## 3 – [Install the UnitTestBot client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install_client)
 
