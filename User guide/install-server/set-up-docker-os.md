@@ -26,11 +26,11 @@ usermod -aG sudo utbot
 ```bash
 passwd utbot
 ```
-5. Install OpenSSH server:
+5. Install the OpenSSH server:
 ```bash
 apt update && apt install  openssh-server sudo -y
 ``` 
-6. Set up SSH connection:
+6. Set up an SSH connection:
 ```bash
 service ssh start
 ```
