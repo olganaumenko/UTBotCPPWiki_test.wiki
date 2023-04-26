@@ -11,7 +11,7 @@
 
 ## 2 – [Install the UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
 
-* [For **Linux**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/linux)
+* [For **Linux** or **macOS**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/linux-macos)
    * [Set up Docker](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
    * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
    * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
@@ -25,10 +25,6 @@
       * [Set up Docker](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
       * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
       * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
-* [For **macOS**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/macos)
-   * [Set up Docker](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
-   * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
-   * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
 
 ## 3 – [Install the UnitTestBot client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install_client)
 
