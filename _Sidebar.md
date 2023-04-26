@@ -22,7 +22,7 @@
       * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
    * Using Docker via WSL
       * [Set up WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
-      * [Set up Docker on WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
+      * [Set up Docker](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
       * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
       * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
 * [For **macOS**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/macos)
