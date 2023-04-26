@@ -11,21 +11,21 @@
 
 ## 2 – [Install the UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
 
-* [if you have **Linux**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/linux)
+* [For **Linux**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/linux)
    * [Set up Docker](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
    * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
    * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
-* [if you have **Windows**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/windows)
-   * Using WSL:
+* [For **Windows**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/windows)
+   * Using WSL
       * [Set up WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
       * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
       * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
-   * Using Docker via WSL:
+   * Using Docker via WSL
       * [Set up WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
       * [Set up Docker on WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
       * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
       * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
-* [if you have **macOS**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/macos)
+* [For **macOS**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/macos)
    * [Set up Docker](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
    * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
    * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
