@@ -16,11 +16,11 @@
    * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
    * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
 * [if you have Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/windows)
-   * To use Windows Subsystem for Linux (WSL):
+   * Using WSL:
       * [Set up WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
       * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
       * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
-   * To use Docker via WSL:
+   * Using Docker via WSL:
       * [Set up WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
       * [Set up Docker on WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
       * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
