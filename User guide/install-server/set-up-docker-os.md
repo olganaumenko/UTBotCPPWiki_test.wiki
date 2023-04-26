@@ -1,10 +1,10 @@
 # Set up Docker and run a container with Ubuntu 18.04
 
-To install Docker Desktop, follow the instructions for your OS:
+To install Docker, follow the instructions for your OS:
 
-* [Linux](https://docs.docker.com/desktop/install/linux-install/)
-* [Windows](https://docs.docker.com/desktop/install/windows-install/)
-* [macOS](https://docs.docker.com/desktop/install/mac-install/)
+* [Linux]()
+* [Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-docker-windows)
+* [macOS]()
 
 To run a Docker container with Ubuntu 18.04:
 
@@ -26,11 +26,11 @@ usermod -aG sudo utbot
 ```bash
 passwd utbot
 ```
-5. Set up SSH connection:
+5. Install OpenSSH server:
+```bash
+apt update && apt install  openssh-server sudo -y
+``` 
+6. Set up SSH connection:
 ```bash
 service ssh start
-```
-6. Exit Docker:
-```bash
-exit
 ```

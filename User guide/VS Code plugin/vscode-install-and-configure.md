@@ -63,7 +63,7 @@ _via Docker_, you need to sync files within a local directory to a remote server
 ```json 
 {
    "name": "UTBot Server",
-   "host": "user", // your host name
+   "host": "127.0.0.1", // your host name or IP address
    "protocol": "sftp",
    "port": 5522,
    "username": "utbot",
@@ -81,7 +81,7 @@ _via Docker_, you need to sync files within a local directory to a remote server
 2. Clear the **Default server configuration on localhost (or WSL2)** checkbox.
 3. Enter your values in the setting fields — the same as in `sftp.json`:
 
-	* **Host:** your host name
+	* **Host:** your host name or IP address
 	* **gRPC port:** `2121`
 	* **SFTP port:** `5522`
 	* **Project Path On Server:** the path to your project on the server host
