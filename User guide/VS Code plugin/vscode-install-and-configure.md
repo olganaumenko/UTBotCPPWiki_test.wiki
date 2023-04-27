@@ -2,6 +2,7 @@
 
 <!-- TOC -->
   * [Install the plugin](#install-the-plugin)
+  * [Open the project](#open-the-project)
   * [Configure the plugin using _UTBot: Quickstart_ wizard](#configure-the-plugin-using-utbot-quickstart-wizard)
     * [On the same machine or via WSL](#on-the-same-machine-or-via-wsl)
     * [On different machines or via Docker](#on-different-machines-or-via-docker)
@@ -20,6 +21,10 @@ To install the plugin from the VSIX file:
    **Install**.
 
 Now the UnitTestBot C/C++ plugin is displayed in **File** > **Preferences** > **Extensions** > **Installed**.
+
+## Open the project
+
+Go to **File** > **Open Folder** and select the one containing the project to generate tests for.
 
 ## Configure the plugin using _UTBot: Quickstart_ wizard
 

@@ -1,6 +1,16 @@
 # Generate tests
 
 
+### Open project in CLion
+For test project, we recommend to
+use [c-example](https://github.com/UnitTestBot/UTBotCpp/tree/main/integration-tests/c-example)
+
+
+- Go to `Project view` and right-click on your project root, then
+  choose `Deployment`, click `Upload to ...` and choose the name of your
+  SFTP configuration:
+
+
 
 
 	- For project
