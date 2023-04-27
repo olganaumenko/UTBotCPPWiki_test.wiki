@@ -1,12 +1,12 @@
 # Set up Docker and run a container with Ubuntu 18.04
 
-To install Docker, follow the instructions for your OS:
+Install Docker using the instructions for your OS:
 
 * [Linux]()
 * [Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-docker-windows)
 * [macOS]()
 
-To run a Docker container with Ubuntu 18.04:
+Run a Docker container with Ubuntu 18.04:
 
 1. Create a container:
 ```bash

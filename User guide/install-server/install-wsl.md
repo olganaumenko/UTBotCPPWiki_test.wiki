@@ -15,18 +15,19 @@ To install WSL2 on you Windows 10 or Windows 11 machine:
 wsl --install -d Ubuntu-18.04
 ```
 2. Perform the initial setup for WSL2 user (in this example, we use "utbot"):
-  ```bash
-  Installing, this may take a few minutes...
-  Please create a default UNIX user account. The username does not need to match your Windows username.
-  For more information visit: https://aka.ms/wslusers
-  Enter new UNIX username: utbot
-  Enter new UNIX password:
-  Retype new UNIX password:
-  passwd: password updated successfully
-  Installation successful!
-  To run a command as administrator (user "root"), use "sudo <command>".
-  See "man sudo_root" for details.
-  ```
+
+> ```bash
+> Installing, this may take a few minutes...
+> Please create a default UNIX user account. The username does not need to match your Windows username.
+> For more information visit: https://aka.ms/wslusers
+> Enter new UNIX username: utbot
+> Enter new UNIX password:
+> Retype new UNIX password:
+> passwd: password updated successfully
+> Installation successful!
+> To run a command as administrator (user "root"), use "sudo <command>".
+> See "man sudo_root" for details.
+> ```
 3. Check if installation is successful: the new WSL2 container is called _Ubuntu-18.04_ by default:
 ```PowerShell
   C:\Users\user> wsl --list --verbose
