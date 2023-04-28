@@ -2,7 +2,7 @@
 
 You can read the resulting tests, run them, and view coverage. The SARIF reports are also available.
 
-## Read the generated tests
+## Read generated tests
 
 You can find the resulting tests in the default `tests` directory unless you have changed it manually.
 
