@@ -10,10 +10,10 @@ or go ahead and apply the tool to your real-life code.
 When you open the project for the first time, the _UTBot: Quickstart_ wizard opens automatically. As soon as you 
 perform the initial setup, two messages appear in the notification area (lower right):
 
-1. _"Build folder "build" specified in Preferences, does not exist."_ — press **Create build folder**.
+1. _"Build folder "build" specified in Preferences, does not exist."_ — select **Create build folder**.
 
 2. _"Project is not configured properly: 'compile_commands.json' is missing in the build folder. Please, 
-follow the guide to fix it, or UTBot can try to configure it automatically."_ — press **Configure**.<br> 
+follow the guide to fix it, or UTBot can try to configure it automatically."_ — select **Configure**.<br> 
 You can also configure the project later: go to **View** > **Command Palette...** and enter _UTBot: Configure 
    project_ or _UTBot: Reset cache and configure project_.</br>
 
