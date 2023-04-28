@@ -33,7 +33,7 @@ Each time you run tests with coverage, the coverage data is created, and you get
 coverage data for "UTBot coverage suite"?" Choose the required scenario:
 * to display the merged coverage data from multiple runs — select **Add to active suites**
 * to replace the initial coverage data with the current one — select **Replace active suites**
-* to display initial coverage data — select **Do not apply collected coverage**
+* to display the initial coverage data — select **Do not apply collected coverage**
 
 ## Get SARIF reports
 
