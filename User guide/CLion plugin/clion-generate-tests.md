@@ -51,4 +51,4 @@ All these commands are available via **Search Everywhere**: go to **Navigate** >
 _UTBot: Generate Tests_.
 
 _Note:_ it may take time to analyze a big project — check the progress bar. Once analysis is completed, the `tests` 
-folder appears in your project folder in the **Project** tool window: test names look like `test_%filename%.cpp`.
+folder appears in your project folder: test names look like `test_%filename%.cpp`.

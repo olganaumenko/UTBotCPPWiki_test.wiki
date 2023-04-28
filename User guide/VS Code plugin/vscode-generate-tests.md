@@ -51,5 +51,5 @@ All these commands are available via **Command Palette...**: go to **View** > **
 enter _UTBot: Generate Tests_.
 
 _Note:_ it may take time to analyze a big project. If the message in the notification area (lower right) stays active, 
-analysis is still in progress. Once it is completed, the `tests` folder appears in your project folder in 
-**Explorer**: test names look like `test_%filename%.cpp`.
+analysis is still in progress. Once it is completed, the `tests` folder appears in your project folder: test names 
+look like `test_%filename%.cpp`.
