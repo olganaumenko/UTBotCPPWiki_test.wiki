@@ -19,10 +19,10 @@ According to settings, they may have short or verbose descriptions:
 
 ## Run tests with coverage
 
-To run _the given test_ right from the **Editor**, use a `Run Test With Coverage` CodeLens above it.
+To run _the given test_ right from the **Editor**, use the **Run Test With Coverage** CodeLens above it.
 
-To run _all the tests in the file_, use a `Run Tests With Coverage` CodeLens located above `namespace UTBot`.
-You can also call the `Run All Tests and Show Coverage` command.
+To run _all the tests in the file_, use the **Run Tests With Coverage** CodeLens located above `namespace UTBot`.
+You can also go to **View** > **Command Palette...** and enter _Run All Tests and Show Coverage_.
 
 After the test run, the line coverage information appears in the Visual Studio Code gutter near the source code:
 * green — covered
