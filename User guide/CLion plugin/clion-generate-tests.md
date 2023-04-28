@@ -47,6 +47,9 @@ triggers the engine to terminate test execution.
 > UnitTestBot C/C++ cannot solve NP-hard problems, so do not use this feature on hash functions. Set up a
 > condition (an equation or inequation) the target output should satisfy: choose a proper operator (in C syntax) and insert a value (constants supported only).
 
+You can also generate tests for code snippet, which is unrelated to a project: open the snippet, go to **Navigate** > 
+**Search Everywhere** and enter _UTBot: Generate Tests For Code Snippet_.
+
 All these commands are available via **Search Everywhere**: go to **Navigate** > **Search Everywhere** and enter 
 _UTBot: Generate Tests_.
 

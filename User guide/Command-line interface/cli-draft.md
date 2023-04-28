@@ -1,21 +1,6 @@
-## Using Command Line Interface
+# Command-line interface
 
-This case is much simpler: you can stop the UTBot Server and invoke it as specified in
-in [CLI overview](command-line-interface). You do need to install VS Code extension, as all the work happens in command
-line.
-
-
-<!---
-name: Command Line Interface
-route: /docs/cpp/usage/cli
-parent: Documentation
-menu: Usage
-description: Command Line Interface (CLI) allows users to get access to all UnitTestBot features via command line without any specific client (i.e. VSCode). 
---->
-
-# Command Line Interface
-
-**Command Line Interface (CLI)** allows users to get access to all UnitTestBot features via command line without any
+Command Line Interface (CLI) allows users to get access to all UnitTestBot features via command line without any
 specific client (i.e. VSCode).
 
 All the commands that are provided in UnitTestBot extension for Microsoft Visual Studio Code can be accessed directly
