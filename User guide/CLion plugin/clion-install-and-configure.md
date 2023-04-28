@@ -8,7 +8,7 @@
     * [On different machines or via Docker](#on-different-machines-or-via-docker)
       * [Configure an SFTP connection](#configure-an-sftp-connection)
       * [Upload the project to the remote server](#upload-the-project-to-the-remote-server)
-      * [Configure the plugin via wizard](#configure-the-plugin-via-wizard)
+      * [Perform the initial plugin setup](#perform-the-initial-plugin-setup)
 <!-- TOC -->
 
 ## Install the plugin
@@ -86,7 +86,7 @@ Go to **Settings** > **Build, Execution, Deployment** > **Deployment**.
 In the **Project** tool window, right-click on your project root folder, select **Deployment** > **Upload to...** and 
 choose the name of your SFTP configuration (e.g., `UTBot server`).
 
-#### Configure the plugin via wizard
+#### Perform the initial plugin setup
 
 Launch the _UTBot Quickstart_ wizard: go to **Navigate** > **Search Everywhere** and enter _UTBot Quickstart_. Click on it.
 Make sure the **Default server configuration on localhost (or WSL2)** checkbox is cleared.

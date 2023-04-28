@@ -7,7 +7,7 @@
     * [On the same machine or via WSL](#on-the-same-machine-or-via-wsl)
     * [On different machines or via Docker](#on-different-machines-or-via-docker)
       * [Configure an SFTP connection](#configure-an-sftp-connection)
-      * [Perform the initial UnitTestBot C/C++ setup](#perform-the-initial-unittestbot-cc-setup)
+      * [Perform the initial plugin setup](#perform-the-initial-plugin-setup)
 <!-- TOC -->
 
 ## Install the plugin
@@ -80,7 +80,7 @@ _via Docker_, you need to sync files within a local directory to a remote server
 }
 ``` 
 
-#### Perform the initial UnitTestBot C/C++ setup
+#### Perform the initial plugin setup
 
 1. Go to **View** > **Command Palette...** and enter _Run UTBot: Quickstart Wizard_.
 2. Clear the **Default server configuration on localhost (or WSL2)** checkbox.
