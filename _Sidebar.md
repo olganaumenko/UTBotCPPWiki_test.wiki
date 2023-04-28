@@ -42,9 +42,7 @@
 * [Fine-tune test generation](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-fine-tune)
 * [Get use of test results](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-get-use-of-results)
 
-### 3c – [Command-line interface](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cli-draft)
-
-### 3d – [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/CodeAnalyzer)
+### 3c – [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/CodeAnalyzer)
 
 ## [Troubleshooting](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/troubleshooting)
 
