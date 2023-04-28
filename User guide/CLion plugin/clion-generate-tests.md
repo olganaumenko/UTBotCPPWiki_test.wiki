@@ -1,171 +1,54 @@
-# Generate tests
+# Generate tests with default configuration
 
+Make sure the UnitTestBot C/C++ client is connected to the server, and try UnitTestBot C/C++ on a simple example
+project (e.g.,
+[c-example](https://github.com/UnitTestBot/UTBotCpp/tree/main/integration-tests/c-example))
+or go ahead and apply the tool to your real-life code.
 
-### Open project in CLion
-For test project, we recommend to
-use [c-example](https://github.com/UnitTestBot/UTBotCpp/tree/main/integration-tests/c-example)
+## Build and configure your project
 
+As soon as you perform the initial setup, two messages appear in the notification area (lower right):
 
+1. _"UTBot: Build directory not found!
+   Build directory does not exist on server filesystem."_ — select **Generate build directory**.
 
-5) #### Check project configuration
-  - Click on the connection widget and choose `Configure project`
-  - Click on the `Generate build directory`
-  - Click on the `Generate Missing Json Files`
-  - 
+2. _"UTBot: Project not configured
+   File compile_commands.json is missing in the build directory."_ — select **Generate Missing JSON Files**.<br>
+   You can also configure the project later: in the **Status Bar** (lower right), select the **UTBot** widget and choose
+   **Configure Project**.</br>
 
+## Generate tests
 
-    The UnitTestBot C/C++ plugin builds and configures the project under test automatically — see notifications.
+With UnitTestBot C/C++ you can generate tests for a project, a folder, a file, a function, or a line; tests
+with the prompted result, and tests that fail an assertion.
 
+In the CLion **Project** tool window, select the folder or a file, right-click and choose the required command:
+* **UTBot: Generate Tests For Current File** (for a selected file only)
+* **UTBot: Generate Tests For Folder**
+* **UTBot: Generate Tests For Project**
 
+In the **Editor**, place the caret at the function body. Right-click, scroll down the menu, select
+**UTBot Generate Tests...** and choose the required option:
 
+- **for Current File**
+> You can generate tests for `'*.c'` files.
 
-- Go to `Project view` and right-click on your project root, then
-  choose `Deployment`, click `Upload to ...` and choose the name of your
-  SFTP configuration:
+- **for Current Function**
+> Only public functions (declared in a corresponding header file) are considered as test targets.
 
+- **for Current Line**
+> You can generate tests that cover a specific line.
 
+- **that Fail Current Assertion**
+> We do not recommend to include tests that fail an assertion to a common test suite with regular checks as a failure
+triggers the engine to terminate test execution.
 
+- **with Prompted Result**
+> UnitTestBot C/C++ cannot solve NP-hard problems, so do not use this feature on hash functions. Set up a
+> condition (an equation or inequation) the target output should satisfy: choose a proper operator (in C syntax) and insert a value (constants supported only).
 
-	- For project
-		- in CLion invoke `UTBot: Generate Tests For Project` action from the search (opened by pressing `Shift` twice)
-		- right click on any item in CLion project view and choose `UTBot: Generate Tests For Project`
-	- For file
-		- for opened c/cpp file in editor: right click in editor, choose `UTBot generate tests...` and then `For Current File`
-		- or invoke `UTBot: Generate Tests For File` action from the search (opened by pressing `Shift` twice)
-		- or right click on c/cpp file in project view and choose `UTBot: Generate Tests For File`
-	- For function open file with function
-		- place cursor in function body, right click `UTBot generate tests...`, choose invoke `UTBot: Generate Tests For Current Function`
-		- place cursor in function body, invoke `UTBot: Generate Tests for Current Function` from search (opened by pressing `Shift` twice)
+All these commands are available via **Search Everywhere**: go to **Navigate** > **Search Everywhere** and enter 
+_UTBot: Generate Tests_.
 
-You can trigger tests generation in multiple ways:
-- From editor context menu. For example, right click in editor and choose `UTBot Generate Tests... for File`
-
-  <img src="https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/images/clion_plugin/generate/from-editor.png?raw=true" alt="fromEditor" height="400" width="500">
-
-- From project view context menu. For example, right click on file in project view and choose:
-  `UTBot: Generate Tests For Folder`
-
-  <img src="https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/images/clion_plugin/generate/from-project-view.png?raw=true" alt="fromProjectView" height="600">
-- From search window. Open search window by pressing `Shift` twice. Then search for a particular
-  action, for instance `UTBot: Generate For project`
-
-
-
-# Generating Tests in CLion
-
-This page describes various ways to generate tests from CLion.
-
-## Generating Tests for Project
-
-You can generate tests for the entire project.
-
-**How-to steps**:
-
-1. Press `Shift` twice to open search window
-2. Search for `UTBot: Generate Tests for project`
-
-![projectClionGif](https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/gifs/clion_plugin/generate/for-project-demo.gif?raw=true)
-
-> 📝**Note**
->
-> It can take some time to analyze a big project. If you see a pop-up message at the right bottom corner of the IDE window, it means analysis is still in progress.
-> Once code analysis is completed, a test folder will be created.
-
-## Generating Tests for Folder
-
-You can generate tests for the folder.
-
-**How-to steps**:
-
-1. Right mouse click on folder in Project View
-2. Select `UTBot: Generate Tests for Folder`
-
-![folderGif](https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/gifs/clion_plugin/generate/for-folder-demo.gif?raw=true)
-
-## Generating Tests for File
-
-You can generate tests for a `'*.c'` file.
-
-> 📝**Note**
->
-> It's worth to note only public functions (declared in a corresponding header file) are considered as targets for tests.
-
-**How-to steps**:
-
-1. Right mouse click in editor for c/cpp file
-2. Select `UTBot: Generate Tests... for Current File`.
-
-![file.Gif](https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/gifs/clion_plugin/generate/for-file-demo.gif?raw=true)
-
-Once code analysis is completed, a test folder with test named according convention `test_%filename%.cpp` will be
-created. Now you can sync local and remote environments, recompile the project and run tests.
-
-## Generating Tests for Function
-
-Generate tests for a particular function is also possible.
-
-**How-to steps**:
-
-1. Move the caret inside function body;
-2. Right mouse click to a text editor;
-3. Select `UTBot: Generate Tests... > for Current Function`.
-
-![function.Gif](https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/gifs/clion_plugin/generate/for-function-demo.gif?raw=true)
-
-Once code analysis is completed, a test folder with test named according convention `test_%filename%.cpp` will be
-created. Now you can sync local and remote environments, recompile the project and run tests.
-
-## Generating Tests for Line
-
-It's even possible to cover a particular branch instead of entire function.
-
-**How-to steps**:
-
-1. Move the caret to a line you're going to cover by a test;
-2. Right mouse click to a text editor;
-3. Select `UTBot: Generate Tests... > for Current Line`.
-
-![lineGif](https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/gifs/clion_plugin/generate/for-line-demo.gif?raw=true)
-
-Once code analysis is completed, a test folder with a test file named according convention `test_%filename%.cpp` will be
-created. Now you can sync local and remote environments, recompile the project and the run test.
-
-## Generating Tests with Prompted Result
-
-If you need to find parameters for which a function returns a specific output, you may find this UTBot feature extremely
-useful.
-
-> 📝**Note**
->
-> In general, UTBot **is not able to solve NP-hard problems**, that's why it is meaningless to use this feature on, for example, hash functions.
-
-**How-to steps**:
-
-1. Move the caret inside a function body;
-2. Right mouse click to a text editor;
-3. Select `UTBot: Generate Tests... > with a Prompted Result`.
-
-![lineGif](https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/gifs/clion_plugin/generate/with-prompted-result-demo.gif?raw=true)
-
-Set up a condition (as an inequation or as an equation) the target output satisfies:
-an operator (in C syntax), a value (constants supported only).
-
-## Generating Tests that Fail Assertion
-
-If some code blocks in your project are guarded by asserts (means, classic C-language asserts provided by "assert.h")
-you probably want to know which parameters break them. With UnitTestBot you can generate tests to find such parameters.
-
-**How-to steps**:
-
-1. Move the caret to a line with `assert(...)` statement you're going to break;
-2. Right mouse click to a text editor;
-3. Select `UTBot: Generate Tests... > that Fail an Assertion`.
-
-![lineGif](https://github.com/UnitTestBot/unittestbot.github.io/blob/source/resources/gifs/clion_plugin/generate/for-assertion-demo.gif?raw=true)
-
-Once code analysis is completed, a test folder with a test file named according convention `test_%filename%.cpp` will be
-created.
-
-> ⚠️**Be advised**
->
-> It's not recommended to include assert-failures tests to a common test suite with regular checks as a failure triggers the engine to terminate tests execution.
+_Note:_ it may take time to analyze a big project — check the progress bar. Once analysis is completed, the `tests` 
+folder appears in your project folder in the **Project** tool window: test names look like `test_%filename%.cpp`.

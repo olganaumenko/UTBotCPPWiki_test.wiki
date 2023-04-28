@@ -23,6 +23,7 @@ With UnitTestBot C/C++ you can generate tests for a project, a folder, a file, a
 with the prompted result, and tests that fail an assertion.
 
 In Visual Studio Code **Explorer**, select the folder or a file, right-click and choose the required command:
+* **UTBot: Generate Tests For Current File** (for a selected file only)
 * **UTBot: Generate Tests For Folder**
 * **UTBot: Generate Tests For Project**
 
