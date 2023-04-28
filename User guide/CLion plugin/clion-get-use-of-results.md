@@ -29,10 +29,10 @@ After the test run, the line coverage information appears in the CLion gutter ne
 * yellow — partially covered
 * red — uncovered
 
-Each time you run tests with coverage, coverage data is created, and you get a dialog: "Do you want to display 
+Each time you run tests with coverage, the coverage data is created, and you get a dialog: "Do you want to display 
 coverage data for "UTBot coverage suite"?" Choose the required scenario:
 * to display the merged coverage data from multiple runs — select **Add to active suites**
-* to replace previous coverage data with current coverage — select **Replace active suites**
+* to replace the initial coverage data with the current one — select **Replace active suites**
 * to display initial coverage data — select **Do not apply collected coverage**
 
 ## Get SARIF reports
