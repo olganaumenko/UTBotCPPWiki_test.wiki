@@ -6,6 +6,19 @@ For test project, we recommend to
 use [c-example](https://github.com/UnitTestBot/UTBotCpp/tree/main/integration-tests/c-example)
 
 
+
+5) #### Check project configuration
+  - Click on the connection widget and choose `Configure project`
+  - Click on the `Generate build directory`
+  - Click on the `Generate Missing Json Files`
+  - 
+
+
+    The UnitTestBot C/C++ plugin builds and configures the project under test automatically — see notifications.
+
+
+
+
 - Go to `Project view` and right-click on your project root, then
   choose `Deployment`, click `Upload to ...` and choose the name of your
   SFTP configuration:
