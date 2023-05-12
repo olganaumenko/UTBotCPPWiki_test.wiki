@@ -5,4 +5,4 @@ choose one of the client interfaces and follow the installation and usage instru
 
 * [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vs-code-plugin_draft)
 * [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-plugin-draft)
-* [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/CodeAnalyzer)
+* [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/GitHub-action)
