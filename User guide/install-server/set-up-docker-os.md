@@ -2,9 +2,9 @@
 
 Install Docker using the instructions for your OS:
 
-* [Linux]()
+* [Linux](https://docs.docker.com/engine/install/)
 * [Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-docker-windows)
-* [macOS]()
+* [macOS](https://pilsniak.com/how-to-install-docker-on-mac-os-using-brew) (external link)
 
 Run a Docker container with Ubuntu 18.04:
 

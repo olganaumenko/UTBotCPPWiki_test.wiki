@@ -1,12 +1,4 @@
-<!---
-name: UTBotCpp Code Analyzer
-route: /docs/cpp/usage/CodeAnalyzer
-parent: Documentation
-menu: Usage
-description: UTBotCpp Code Analyzer an connection to GitHub and VS Code
---->
-
-# UTBotCpp Code Analyzer
+# GitHub Action
 
 In this section we describe what code analyzer UTBot supports. 
 Code analyzer report in SARIF (Static Analysis Results Interchange Format). SARIF format is JSON-based. We can use SARIF reports in products that support showing directly or with plugins.  GitHub or Visual Studio Code are good examples.
