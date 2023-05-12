@@ -2,7 +2,7 @@
 
 Install Docker using the instructions for your OS:
 
-* [Linux](https://docs.docker.com/engine/install/)
+* [Linux](https://docs.docker.com/engine/install/) (external link)
 * [Windows](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-docker-windows)
 * [macOS](https://pilsniak.com/how-to-install-docker-on-mac-os-using-brew) (external link)
 
