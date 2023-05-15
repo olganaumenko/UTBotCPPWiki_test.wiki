@@ -41,7 +41,7 @@ To start using UnitTestBot C/C++, follow the wizard:
 * To open the wizard _on demand_, go to **View** > **Command Palette...** and enter _Run UTBot: Quickstart Wizard_.
   Click on it.
 
-[[user-guide/images/vscode-wizard-initial.PNG|UnitTestBot Quickstart wizard]]
+[[user-guide/images/vscode-wizard-initial.PNG|UnitTestBot Quickstart wizard — initial]]
 
 The UnitTestBot C/C++ server and the client can be installed on the same or on different machines. WSL and Docker
 also behave differently: WSL automatically forwards the source paths to the server host,
