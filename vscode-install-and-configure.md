@@ -31,6 +31,8 @@ Now the UnitTestBot C/C++ plugin is displayed in **File** > **Preferences** > **
 
 Go to **File** > **Open Folder** and select the one containing the project to generate tests for.
 
+[[user-guide/images/open-folder.png|Opening folder]]
+
 ## Configure the plugin using _UTBot: Quickstart_ wizard
 
 To start using UnitTestBot C/C++, follow the wizard:
