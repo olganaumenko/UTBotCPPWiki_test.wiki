@@ -18,12 +18,14 @@ To install the plugin from the VSIX file:
 2. In your Visual Studio Code, go to **File** > **Preferences** > **Extensions** and select **Views and More Actions...**.
    Select **Install from VSIX**.
 
-[[user-guide/images/install-from-vsix.PNG|TEST]]
+[[user-guide/images/install-from-vsix.PNG|Installing from VSIX]]
 
 3. In the folder with the unarchived files from the release artifact, select the `utbot_plugin.vsix` file and press
    **Install**.
 
 Now the UnitTestBot C/C++ plugin is displayed in **File** > **Preferences** > **Extensions** > **Installed**.
+
+[[user-guide/images/installed.PNG|Plugin installed]]
 
 ## Open the project
 
