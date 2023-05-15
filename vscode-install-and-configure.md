@@ -54,7 +54,7 @@ If the UnitTestBot C/C++ server and the client are installed _on the same machin
 _via WSL_ (without using Docker), make sure the **Default server configuration on localhost (or WSL2)** checkbox is 
 selected.
 
-[[user-guide/images/vscode-wizard-default1.PNG|UnitTestBot Quickstart wizard — default configuration — step 1]]
+[[user-guide/images/vscode-wizard-default-step-1.PNG|UnitTestBot Quickstart wizard — default configuration — step 1]]
 
 The default settings are:
 * **Host:** `localhost`
