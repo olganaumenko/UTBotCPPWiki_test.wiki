@@ -19,7 +19,6 @@ To install the plugin from the VSIX file:
    Select **Install from VSIX**.
 
 [[user-guide/images/install-from-vsix.PNG|TEST]]
-[[/images/install-or-update/uninstall_sec.PNG|Uninstalling plugin]]
 
 3. In the folder with the unarchived files from the release artifact, select the `utbot_plugin.vsix` file and press
    **Install**.
