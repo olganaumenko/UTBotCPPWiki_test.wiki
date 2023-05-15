@@ -41,7 +41,7 @@ To start using UnitTestBot C/C++, follow the wizard:
 * To open the wizard _on demand_, go to **View** > **Command Palette...** and enter _Run UTBot: Quickstart Wizard_.
   Click on it.
 
-[[user-guide/images/vscode-wizard-initial.PNG|UnitTestBot Quickstart wizard — initial]]
+[[user-guide/images/vscode-wizard-initial.PNG|UnitTestBot Quickstart wizard]]
 
 The UnitTestBot C/C++ server and the client can be installed on the same or on different machines. WSL and Docker
 also behave differently: WSL automatically forwards the source paths to the server host,
@@ -56,6 +56,10 @@ selected.
 
 [[user-guide/images/vscode-wizard-default-step-1.PNG|UnitTestBot Quickstart wizard — default configuration — step 1]]
 
+Follow the default procedure — press **Next** until configuration is complete.
+
+[[user-guide/images/vscode-wizard-default-step-2.PNG|UnitTestBot Quickstart wizard — default configuration — step 2]]
+
 The default settings are:
 * **Host:** `localhost`
 * **gRPC port:** `2121`
@@ -63,8 +67,6 @@ The default settings are:
 * **Project Path On Server:** autofilled
 * **Build Directory:** `build`
 * **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br><br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`</br>
-
-Follow the default procedure — press **Next** until configuration is complete.
 
 ### On different machines or via Docker
 
