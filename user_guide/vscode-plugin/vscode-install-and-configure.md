@@ -17,6 +17,9 @@ To install the plugin from the VSIX file:
 1. Download a ZIP archive with the release artifact. You can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases). Unarchive this ZIP file.
 2. In your Visual Studio Code, go to **File** > **Preferences** > **Extensions** and select **Views and More Actions...**.
    Select **Install from VSIX**.
+
+[[/images/install-or-update/install_from_disk_sec.PNG|Installing from disk]]
+
 3. In the folder with the unarchived files from the release artifact, select the `utbot_plugin.vsix` file and press
    **Install**.
 
