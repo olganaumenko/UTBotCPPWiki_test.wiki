@@ -32,7 +32,7 @@ other functions from the project, UTBot can provide KLEE with their bitcode as w
 use generated symbolic stubs for them [stubs](stubs).
 
 KLEE produces files that represent test cases for a given function, and UTBot parses and transforms them to C++ test
-files (for supported C/C++ features, see [C syntax](c-syntax), [C++ syntax](cpp-syntax)), which present the test cases
+files (for supported C/C++ features, see [C syntax](c-syntax), [C++ syntax](../../General/cpp-syntax.md)), which present the test cases
 with [GoogleTest](https://google.github.io/googletest/) framework. UTBot also provides its users with a build system for
 generated tests, automatically compiling and linking them with project files. Users can run
 tests [[more info](generating-and-running-tests)] with a single click and see the results and coverage information in
