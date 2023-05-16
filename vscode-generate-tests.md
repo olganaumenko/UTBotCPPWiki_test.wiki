@@ -69,5 +69,9 @@ enter _UTBot: Generate Tests_.
 [[user-guide/images/vscode-command-palette-generate.png|All commands for generating tests]]
 
 _Note:_ it may take time to analyze a big project. If the message in the notification area (lower right) stays active, 
-analysis is still in progress. Once it is completed, the `tests` folder appears in your project folder: test names 
+analysis is still in progress. 
+
+[[user-guide/images/vscode-running.PNG|UnitTestBot in progress notification]]
+
+Once it is completed, the `tests` folder appears in your project folder: test names 
 look like `test_%filename%.cpp`.
