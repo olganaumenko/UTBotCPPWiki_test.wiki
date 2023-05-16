@@ -20,7 +20,7 @@ To install the plugin from the VSIX file:
 2. In your Visual Studio Code, go to **File** > **Preferences** > **Extensions** and select **Views and More Actions...**.
    Select **Install from VSIX**.
 
-[[user-guide/images/vscode-install-from-vsix.PNG|Installing from VSIX]]
+[[user-guide/images/vscode/vscode-install-from-vsix.PNG|Installing from VSIX]]
 
 3. In the folder with the unarchived files from the release artifact, select the `utbot_plugin.vsix` file and press
    **Install**.
