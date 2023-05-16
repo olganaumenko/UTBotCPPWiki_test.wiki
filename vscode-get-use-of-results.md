@@ -14,9 +14,11 @@ Test names look like `test_%filename%.cpp`.
 Tests are grouped into _regression_ or _error_ regions with the passing or failing tests correspondingly.
 
 Regression region:
+
 [[user-guide/images/vscode-test-region-regression.PNG|Regression region]]
 
 Error region:
+
 [[user-guide/images/vscode-test-region-error.PNG|Error region]]
 
 Test structure follows the [Google Test format](http://google.github.io/googletest/gmock_for_dummies.html).
