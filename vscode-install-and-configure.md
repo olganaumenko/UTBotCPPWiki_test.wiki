@@ -109,7 +109,7 @@ _via Docker_, you need to sync files within a local directory to a remote server
 	* **Build Directory:** `build`
 	* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br><br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`</br>
 
-[[user-guide/images/vscode-quickstart-remote-step 1.PNG|UnitTestBot Quickstart wizard — default configuration — step 1]]
+[[user-guide/images/vscode-quickstart-remote-step 1.PNG|UnitTestBot Quickstart wizard — remote configuration — step 1]]
 
 Follow the default procedure — press **Next** until configuration is complete.
 
