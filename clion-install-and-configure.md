@@ -26,9 +26,13 @@ To install the plugin from the ZIP file:
 
 To check if the plugin is enabled, go to **File** > **Settings** > **Plugins** and choose **Installed**.
 
+[[images/clion/clion-plugin-installed.PNG|PLugin installed]]
+
 ## Open the project
 
 Go to **File** > **Open...** and select the project to generate tests for.
+
+[[images/clion/clion-open-project.PNG|Open project]]
 
 ## Configure the plugin using _UTBot: Quickstart_ wizard
 
@@ -43,8 +47,12 @@ Choose one of two paths in the wizard to start using UnitTestBot C/C++:
 To launch the _UTBot Quickstart_ wizard, go to **Navigate** > **Search Everywhere** and enter _UTBot Quickstart_. 
 Click on it.
 
+[[images/clion/clion-search-wizard.PNG|Search everywhere: UTBot Quickstart]]
+
 You can also find the wizard in the **Status Bar** (lower right): select the **UTBot** widget and choose 
 **Quickstart wizard**.
+
+[[images/clion/clion-utbot-widget.PNG|UTBot widget: UTBot Quickstart]]
 
 ### On the same machine or via WSL
 
