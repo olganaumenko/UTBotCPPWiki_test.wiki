@@ -106,14 +106,14 @@ Go to **Settings** > **Build, Execution, Deployment** > **Deployment**.
 
 * On the **Mappings** tab, specify the path to your project on the remote machine:
 
-	**Deployment path:** `/home/utbot/remote/c-example`
-
 [[images/clion/clion-sftp-ssh-config-mapping.PNG|Deployment path]]
 
 #### Upload the project to the remote server
 
 In the **Project** tool window, right-click on your project root folder, select **Deployment** > **Upload to...** and 
 choose the name of your SFTP configuration (e.g., `UTBot server`).
+
+[[images/clion/clion-upload-to-server.PNG|Upload to server]]
 
 #### Perform the initial plugin setup
 
@@ -126,6 +126,8 @@ The default settings are:
 * **Remote Path:** `/home/utbot/remote/c-example`
 * **Build Directory:** `build`
 * **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br><br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`</br>
+
+[[images/clion/clion-wizard-remote-step-1.PNG|Configuring plugin]]
 
 Follow the default procedure — press **Next** until configuration is complete.
 
