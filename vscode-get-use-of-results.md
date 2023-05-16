@@ -9,7 +9,7 @@ changed it manually.
 
 Test names look like `test_%filename%.cpp`.
 
-[[user-guide/images/vscode-test-folder.PNG|Test folder]]
+[[user-guide/images/vscode-test-folder-file.PNG|Test folder]]
 
 Tests are grouped into _regression_ or _error_ regions with the passing or failing tests correspondingly.
 
