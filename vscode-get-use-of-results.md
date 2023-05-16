@@ -66,7 +66,9 @@ SARIF is the Static Analysis Results Interchange Format — a standard, JSON-bas
 analysis tools. For more information, please refer to [SARIF Tutorials](https://github.com/microsoft/sarif-tutorials/blob/main/README.md).
 
 To get the most out of the `.sarif` files right in Visual Studio Code, install the
-[SARIF Viewer](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer). 
+[SARIF Viewer](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer).
+
+[[user-guide/images/vscode-sarif.PNG|SARIF viewer]]
 
 ### Generation and execution statistics
 
