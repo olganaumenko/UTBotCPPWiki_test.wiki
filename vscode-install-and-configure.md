@@ -20,20 +20,20 @@ To install the plugin from the VSIX file:
 2. In your Visual Studio Code, go to **File** > **Preferences** > **Extensions** and select **Views and More Actions...**.
    Select **Install from VSIX**.
 
-[[user-guide/images/install-from-vsix.PNG|Installing from VSIX]]
+[[user-guide/images/vscode-install-from-vsix.PNG|Installing from VSIX]]
 
 3. In the folder with the unarchived files from the release artifact, select the `utbot_plugin.vsix` file and press
    **Install**.
 
 Now the UnitTestBot C/C++ plugin is displayed in **File** > **Preferences** > **Extensions** > **Installed**.
 
-[[user-guide/images/installed.PNG|Plugin installed]]
+[[user-guide/images/vscode-installed.PNG|Plugin installed]]
 
 ## Open the project
 
 Go to **File** > **Open Folder** and select the one containing the project to generate tests for.
 
-[[user-guide/images/open-folder.png|Opening folder]]
+[[user-guide/images/vscode-open-folder.png|Opening folder]]
 
 ## Configure the plugin using _UTBot: Quickstart_ wizard
 
@@ -42,11 +42,11 @@ To start using UnitTestBot C/C++, follow the wizard:
 * The wizard opens _automatically_, if you use UnitTestBot C/C++ for your project for the first time.
 * To open the wizard _on demand_, go to **View** > **Command Palette...**.
 
-[[user-guide/images/command-palette.png|Command Palette]]
+[[user-guide/images/vscode-command-palette.png|Command Palette]]
 
 * Enter _Run UTBot: Quickstart Wizard_. Click on it.
 
-[[user-guide/images/command-palette-wizard.png|Running UnitTestBot Quickstart wizard from Command Palette]]
+[[user-guide/images/vscode-command-palette-wizard.png|Running UnitTestBot Quickstart wizard from Command Palette]]
 
 The UnitTestBot C/C++ server and the client can be installed on the same or on different machines. WSL and Docker
 also behave differently: WSL automatically forwards the source paths to the server host,
