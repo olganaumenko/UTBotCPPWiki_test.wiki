@@ -67,7 +67,11 @@ The default settings are:
 * **Build Directory:** `build`
 * **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br><br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`</br>
 
+[[images/clion/clion-wizard-default-step-1.PNG|UTBot Quickstart wizard: default configuration — Step 1]]
+
 Follow the default procedure — press **Next** until configuration is complete and proceed to generating tests.
+
+[[images/clion/clion-wizard-default-step-2.PNG|UTBot Quickstart wizard: default configuration — Step 2]]
 
 ### On different machines or via Docker
 
@@ -79,7 +83,14 @@ installed via Docker, you have to use the [Deployment](https://www.jetbrains.com
 Go to **Settings** > **Build, Execution, Deployment** > **Deployment**.
 * On the **Connection** tab, select the plus sign to create an SFTP connection (`UTBot server`): 
    * For **Type**, choose **SFTP**.
-   * For **SSH configuration**, select a browse button: in **SSH Configurations**, enter your 
+
+[[images/clion/clion-sftp.PNG|Configuring SFTP connection]]
+
+   * For **SSH configuration**, select a browse button.
+
+[[images/clion/clion-sftp-browse.PNG|Creating SFTP connection]]
+
+   * In **SSH Configurations**, enter your 
       information:
 
       * **Host:** `127.0.0.1`
@@ -87,10 +98,17 @@ Go to **Settings** > **Build, Execution, Deployment** > **Deployment**.
       * **Port:** `5522`
       * **Authentication type:** **OpenSSH config and authentication agent**
 
+[[images/clion/clion-sftp-ssh-config.PNG|SSH configurations]]
+
    * For the **Root path**, select **Autodetect** (e.g., you get `/home/utbot`).
+
+[[images/clion/clion-sftp-ssh-config-connection.PNG|Configuring SSH connection]]
+
 * On the **Mappings** tab, specify the path to your project on the remote machine:
 
 	**Deployment path:** `/home/utbot/remote/c-example`
+
+[[images/clion/clion-sftp-ssh-config-mapping.PNG|Deployment path]]
 
 #### Upload the project to the remote server
 
