@@ -25,7 +25,7 @@ Test structure follows the [Google Test format](http://google.github.io/googlete
 
 According to settings, they may have short or verbose descriptions:
 * Verbose descriptions include parameter declarations, expected and actual values, and the function call (as in the 
-  previous examples).
+  examples above).
 * Short descriptions are concise checks suitable for utility functions with many branches to cover.
 
 [[user-guide/images/vscode-concise-test.PNG|Concise test descriptions]]
@@ -34,16 +34,27 @@ According to settings, they may have short or verbose descriptions:
 
 To run _the given test_ right from the **Editor**, use the **Run Test With Coverage** CodeLens above it.
 
+[[user-guide/images/vscode-run-codelens.PNG|Run tests from Editor]]
+
 To run _all the tests in the file_, use the **Run Tests With Coverage** CodeLens located above `namespace UTBot`.
+
+[[user-guide/images/vscode-run-all-codelens.PNG|Run all tests from Editor]]
+
 You can also go to **View** > **Command Palette...** and enter _Run All Tests and Show Coverage_.
+
+[[user-guide/images/vscode-command-palette-run-all-tests.PNG|Run all tests from Command Palette]]
 
 After the test run, the line coverage information appears in the Visual Studio Code gutter near the source code:
 * green — covered
 * yellow — partially covered
 * red — uncovered
 
+[[user-guide/images/vscode-coverage.PNG|Coverage information]]
+
 If the **Show Test Results** setting is activated, UnitTestBot C/C++ displays the test run results near the test 
 headers. The green dots mark the passing tests, while the red triangles mark the failing tests.
+
+[[user-guide/images/vscode-coverage-show-results.PNG|Showing test results]]
 
 ## Get SARIF reports and statistics
 
