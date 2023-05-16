@@ -23,10 +23,10 @@ Error region:
 
 Test structure follows the [Google Test format](http://google.github.io/googletest/gmock_for_dummies.html).
 
-According to settings, they may have short or verbose descriptions:
+According to settings, tests may have short or verbose descriptions:
 * Verbose descriptions include parameter declarations, expected and actual values, and the function call (as in the 
   examples above).
-* Short descriptions are concise checks suitable for utility functions with many branches to cover.
+* Short descriptions are concise checks suitable for utility functions with many branches to cover (see below).
 
 [[user-guide/images/vscode-concise-test.PNG|Concise test descriptions]]
 
@@ -69,6 +69,10 @@ To get the most out of the `.sarif` files right in Visual Studio Code, install t
 [SARIF Viewer](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer). 
 
 ### Generation and execution statistics
+
+You can find the statistics on server:
+
+[[user-guide/images/vscode-statistics.PNG|Generation and execution statistics]]
 
 Generation statistics are:
 * KLEE Time (s)
