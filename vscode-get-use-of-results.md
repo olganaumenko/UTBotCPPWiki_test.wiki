@@ -9,13 +9,24 @@ changed it manually.
 
 Test names look like `test_%filename%.cpp`.
 
-Test are grouped into _regression_ or _error_ regions with the passing or failing tests correspondingly.
+[[user-guide/images/vscode-test-folder.PNG|Test folder]]
+
+Tests are grouped into _regression_ or _error_ regions with the passing or failing tests correspondingly.
+
+Regression region:
+[[user-guide/images/vscode-test-region-regression.PNG|Regression region]]
+
+Error region:
+[[user-guide/images/vscode-test-region-error.PNG|Error region]]
 
 Test structure follows the [Google Test format](http://google.github.io/googletest/gmock_for_dummies.html).
 
 According to settings, they may have short or verbose descriptions:
+* Verbose descriptions include parameter declarations, expected and actual values, and the function call (as in the 
+  previous examples).
 * Short descriptions are concise checks suitable for utility functions with many branches to cover.
-* Verbose descriptions include parameter declarations, expected and actual values, and the function call.
+
+[[user-guide/images/vscode-concise-test.PNG|Concise test descriptions]]
 
 ## Run tests with coverage
 
