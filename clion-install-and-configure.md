@@ -120,14 +120,14 @@ choose the name of your SFTP configuration (e.g., `UTBot server`).
 Launch the _UTBot Quickstart_ wizard: go to **Navigate** > **Search Everywhere** and enter _UTBot Quickstart_. Click on it.
 Make sure the **Default server configuration on localhost (or WSL2)** checkbox is cleared.
 
+[[images/clion/clion-wizard-remote-step-1.PNG|Configuring plugin]]
+
 The default settings are:
 * **Host:** `127.0.0.1`
 * **Port:** `5521`
 * **Remote Path:** `/home/utbot/remote/c-example`
 * **Build Directory:** `build`
 * **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br><br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`</br>
-
-[[images/clion/clion-wizard-remote-step-1.PNG|Configuring plugin]]
 
 Follow the default procedure — press **Next** until configuration is complete.
 
