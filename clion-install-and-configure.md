@@ -18,6 +18,9 @@ To install the plugin from the ZIP file:
 1. Download a ZIP archive with the release artifact. You can choose the release on [GitHub](https://github.com/UnitTestBot/UTBotCpp/releases). Unarchive this ZIP file.
 2. In your CLion, go to **File** > **Settings**.
 3. Select **Plugins**, click the gear icon and then **Install Plugin from Disk**.
+
+[[images/clion/clion-install-from-disk.PNG|Install plugin from disk]]
+
 4. In the folder with the unarchived files from the release artifact, select the `clion_plugin.zip` file an and click **OK**.
 5. On **Plugins**, click **OK** to apply the changes and restart your IDE if prompted.
 
