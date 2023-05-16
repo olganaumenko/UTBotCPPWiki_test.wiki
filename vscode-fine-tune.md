@@ -5,6 +5,10 @@ can also adjust additional settings for your testing purposes.
 
 Go to **File** > **Preferences** > **Settings** and navigate to **Extensions** > **UnitTestBot**.
 
+[[user-guide/images/vscode-settings.PNG|UnitTestBot settings]]
+
+Adjust the settings, if necessary:
+
 | Setting                       | Default value | Comments                                                                                                                                                                   |
 |-------------------------------|---------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Deployment**                |         |                                                                                                                                                                            |
