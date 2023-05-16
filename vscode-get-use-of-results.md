@@ -9,17 +9,17 @@ changed it manually.
 
 Test names look like `test_%filename%.cpp`.
 
-[[user-guide/images/vscode-test-folder-file.PNG|Test folder]]
+[[images/vscode/vscode-test-folder-file.PNG|Test folder]]
 
 Tests are grouped into _regression_ or _error_ regions with the passing or failing tests correspondingly.
 
 Regression region:
 
-[[user-guide/images/vscode-test-region-regression.PNG|Regression region]]
+[[images/vscode/vscode-test-region-regression.PNG|Regression region]]
 
 Error region:
 
-[[user-guide/images/vscode-test-region-error.PNG|Error region]]
+[[images/vscode/vscode-test-region-error.PNG|Error region]]
 
 Test structure follows the [Google Test format](http://google.github.io/googletest/gmock_for_dummies.html).
 
@@ -28,33 +28,33 @@ According to settings, tests may have short or verbose descriptions:
   examples above).
 * Short descriptions are concise checks suitable for utility functions with many branches to cover (see below).
 
-[[user-guide/images/vscode-concise-test.PNG|Concise test descriptions]]
+[[images/vscode/vscode-concise-test.PNG|Concise test descriptions]]
 
 ## Run tests with coverage
 
 To run _the given test_ right from the **Editor**, use the **Run Test With Coverage** CodeLens above it.
 
-[[user-guide/images/vscode-run-codelens.PNG|Run tests from Editor]]
+[[images/vscode/vscode-run-codelens.PNG|Run tests from Editor]]
 
 To run _all the tests in the file_, use the **Run Tests With Coverage** CodeLens located above `namespace UTBot`.
 
-[[user-guide/images/vscode-run-all-codelens.PNG|Run all tests from Editor]]
+[[images/vscode/vscode-run-all-codelens.PNG|Run all tests from Editor]]
 
 You can also go to **View** > **Command Palette...** and enter _Run All Tests and Show Coverage_.
 
-[[user-guide/images/vscode-command-palette-run-all-tests.PNG|Run all tests from Command Palette]]
+[[images/vscode/vscode-command-palette-run-all-tests.PNG|Run all tests from Command Palette]]
 
 After the test run, the line coverage information appears in the Visual Studio Code gutter near the source code:
 * green — covered
 * yellow — partially covered
 * red — uncovered
 
-[[user-guide/images/vscode-coverage.PNG|Coverage information]]
+[[images/vscode/vscode-coverage.PNG|Coverage information]]
 
 If the **Show Test Results** setting is activated, UnitTestBot C/C++ displays the test run results near the test 
 headers. The green dots mark the passing tests, while the red triangles mark the failing tests.
 
-[[user-guide/images/vscode-coverage-show-results.PNG|Showing test results]]
+[[images/vscode/vscode-coverage-show-results.PNG|Showing test results]]
 
 ## Get SARIF reports and statistics
 
@@ -68,13 +68,13 @@ analysis tools. For more information, please refer to [SARIF Tutorials](https://
 To get the most out of the `.sarif` files right in Visual Studio Code, install the
 [SARIF Viewer](https://marketplace.visualstudio.com/items?itemName=MS-SarifVSCode.sarif-viewer).
 
-[[user-guide/images/vscode-sarif.PNG|SARIF viewer]]
+[[images/vscode/vscode-sarif.PNG|SARIF viewer]]
 
 ### Generation and execution statistics
 
 You can find the statistics on server:
 
-[[user-guide/images/vscode-statistics.PNG|Generation and execution statistics]]
+[[images/vscode/vscode-statistics.PNG|Generation and execution statistics]]
 
 Generation statistics are:
 * KLEE Time (s)

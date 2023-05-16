@@ -12,17 +12,17 @@ perform the initial setup, two messages appear in the notification area (lower r
 
 1. _"Build folder "build" specified in Preferences, does not exist."_ — select **Create build folder**.
 
-[[user-guide/images/vscode-build-notification.PNG|Build notification]]
+[[images/vscode/vscode-build-notification.PNG|Build notification]]
 
 2. _"Project is not configured properly: 'compile_commands.json' is missing in the build folder. Please, 
 follow the guide to fix it, or UTBot can try to configure it automatically."_ — select **Configure**.
 
-[[user-guide/images/vscode-configure-notification.PNG|Configuration notification]]
+[[images/vscode/vscode-configure-notification.PNG|Configuration notification]]
 
 You can also configure the project later: go to **View** > **Command Palette...** and enter _UTBot: Configure 
    project_ or _UTBot: Reset cache and configure project_.
 
-[[user-guide/images/vscode-command-palette-configure.png|Configuring from Command Palette]]
+[[images/vscode/vscode-command-palette-configure.png|Configuring from Command Palette]]
 
 ## Generate tests
 
@@ -34,7 +34,7 @@ In Visual Studio Code **Explorer**, select the folder or a file, right-click and
 * **UTBot: Generate Tests For Folder**
 * **UTBot: Generate Tests For Project**
 
-[[user-guide/images/vscode-generate-from-explorer.PNG|Generating tests from Explorer]]
+[[images/vscode/vscode-generate-from-explorer.PNG|Generating tests from Explorer]]
 
 In the **Editor**, place the caret at the function body. Right-click, scroll down the menu, select 
 **UTBot: Generate Tests...** and choose the required option:
@@ -56,22 +56,22 @@ triggers the engine to terminate test execution.
 > UnitTestBot C/C++ cannot solve NP-hard problems, so do not use this feature on hash functions. Set up a 
 > condition (an equation or inequation) the target output should satisfy: choose a proper operator (in C syntax) and insert a value (constants supported only).
 
-[[user-guide/images/vscode-generate-from-editor.PNG|Generating tests from Editor]]
+[[images/vscode/vscode-generate-from-editor.PNG|Generating tests from Editor]]
 
 You can also generate tests for code snippet, which is unrelated to a project: open the snippet, go to **View** > 
 **Command Palette...** and enter _UTBot: Generate Tests For Code Snippet_.
 
-[[user-guide/images/vscode-command-palette-code-snippet.png|Generating tests for code snippets]]
+[[images/vscode/vscode-command-palette-code-snippet.png|Generating tests for code snippets]]
 
 All these commands are available via **Command Palette...**: go to **View** > **Command Palette...** and 
 enter _UTBot: Generate Tests_.
 
-[[user-guide/images/vscode-command-palette-generate.png|All commands for generating tests]]
+[[images/vscode/vscode-command-palette-generate.png|All commands for generating tests]]
 
 _Note:_ it may take time to analyze a big project. If the message in the notification area (lower right) stays active, 
 analysis is still in progress. 
 
-[[user-guide/images/vscode-running.PNG|UnitTestBot in progress notification]]
+[[images/vscode/vscode-running.PNG|UnitTestBot in progress notification]]
 
 Once it is completed, the `tests` folder appears in your project folder: test names 
 look like `test_%filename%.cpp`.
