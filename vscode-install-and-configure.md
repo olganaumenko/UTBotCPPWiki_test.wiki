@@ -103,11 +103,14 @@ _via Docker_, you need to sync files within a local directory to a remote server
 3. Enter your values in the setting fields — the same as in `sftp.json`:
 
 	* **Host:** your host name or IP address
-	* **gRPC port:** `2121`
+	* **gRPC port:** `5521`
 	* **SFTP port:** `5522`
 	* **Project Path On Server:** the path to your project on the server host
 	* **Build Directory:** `build`
 	* **CMake options:** <br>`-DCMAKE_EXPORT_COMPILE_COMMANDS=ON`</br><br>`-DCMAKE_EXPORT_LINK_COMMANDS=ON`</br>
 
+[[user-guide/images/vscode-quickstart-remote-step 1.PNG|UnitTestBot Quickstart wizard — default configuration — step 1]]
+
 Follow the default procedure — press **Next** until configuration is complete.
+
 The UnitTestBot C/C++ plugin builds and configures the project under test automatically — see notifications.
