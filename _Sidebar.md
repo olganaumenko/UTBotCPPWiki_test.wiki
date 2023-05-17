@@ -44,8 +44,6 @@
 
 ### 3c – [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/GitHub-action)
 
-## [Troubleshooting](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/troubleshooting)
-
 ## Supported syntax
 
 * [C](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/c-syntax)
