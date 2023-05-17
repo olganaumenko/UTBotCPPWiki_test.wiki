@@ -68,7 +68,9 @@ the red ones mark the failing tests.
 
 ## Get SARIF reports
 
-You can find the SARIF reports in the `utbot_report` directory.
+You can find the SARIF reports as well as the statistics in the `utbot_report` directory.
+
+### SARIF
 
 SARIF is the Static Analysis Results Interchange Format — a standard, JSON-based format for the output of static
 analysis tools. For more information, please refer to [SARIF Tutorials](https://github.com/microsoft/sarif-tutorials/blob/main/README.md).
@@ -76,3 +78,30 @@ analysis tools. For more information, please refer to [SARIF Tutorials](https://
 You can view the `.sarif` files right in CLion **Editor**.
 
 [[images/clion/clion-sarif.PNG|SARIF report]]
+
+### Generation and execution statistics
+
+You can find the statistics in the `utbot_report` directory:
+
+[[images/clion/clion-statistics.PNG|Generation and execution statistics]]
+
+Generation statistics are:
+* KLEE Time (s)
+* Solver Time (s)
+* Resolution Time (s)
+* Regression Tests Generated
+* Error Tests Generated
+* Covered Functions
+* Total functions
+
+Execution statistics are:
+* Google Test Execution Time (s)
+* Total Tests Number
+* Passed Tests Number
+* Failed Tests Number
+* Death Tests Number
+* Interrupted Tests Number
+* Total Lines Number
+* Covered Lines Number
+* Line Coverage Ratio (%)
+
