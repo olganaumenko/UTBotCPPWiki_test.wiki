@@ -23,8 +23,9 @@ Error region:
 Test structure follows the [Google Test format](http://google.github.io/googletest/gmock_for_dummies.html).
 
 According to settings, they may have short or verbose descriptions:
-* Verbose descriptions include parameter declarations, expected and actual values, and the function call.
-* Short descriptions are concise checks suitable for utility functions with many branches to cover.
+* Verbose descriptions include parameter declarations, expected and actual values, and the function call (as in the
+  examples above).
+* Short descriptions are concise checks suitable for utility functions with many branches to cover (see below).
 
 [[images/clion/clion-concise-test.PNG|Concise test description]]
 
