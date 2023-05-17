@@ -20,7 +20,7 @@ follow the guide to fix it, or UTBot can try to configure it automatically."_ â€
 [[images/vscode/vscode-configure-notification.PNG|Configuration notification]]
 
 You can also configure the project later: go to **View** > **Command Palette...** and enter _UTBot: Configure 
-   project_ or _UTBot: Reset cache and configure project_.
+project_ or _UTBot: Reset cache and configure project_.
 
 [[images/vscode/vscode-command-palette-configure.png|Configuring from Command Palette]]
 
