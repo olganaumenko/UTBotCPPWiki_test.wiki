@@ -50,3 +50,31 @@
 * [C++](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cpp-syntax)
 
 # Contributor guides
+
+## Developer guides
+
+* To do
+* Create a release
+* Testing release in Docker
+* Label usage guideline
+* Troubleshooting
+
+## Advanced
+
+* How UTBot works
+* How types are fetched and stored
+* Makefiles
+* Symbolic Stdin
+* Lazy initialization
+* Symcretes
+* Objects of symbolic size
+* UTBot Logging Principles
+* Targets
+* Compile database
+* Coverage
+* Generating and running tests
+* Incrementality
+* Linking bitcode
+* Preparing sources for KLEE
+* Stubs inside
+* KLEE patches
