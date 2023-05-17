@@ -5,7 +5,7 @@ can also adjust additional settings for your testing purposes.
 
 Go to **Settings** > **Tools** > **UTBot Settings**.
 
-[[images/clion/clion-settings.PNG|UnitTestBot settings]]
+[[images/clion/clion-settings-initial.PNG|UnitTestBot settings]]
 
 Adjust the settings, if necessary:
 
