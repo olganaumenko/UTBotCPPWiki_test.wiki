@@ -3,7 +3,11 @@
 You have already configured some settings with the _UTBot: Quickstart_ wizard, and you may change them later. You
 can also adjust additional settings for your testing purposes.
 
-Go to **Settings** > **Tools** > **UTBot Settings** and configure the required parameters.
+Go to **Settings** > **Tools** > **UTBot Settings**.
+
+[[images/clion/clion-settings.PNG|UnitTestBot settings]]
+
+Adjust the settings, if necessary:
 
 | Setting                            | Default value                                                             | Comments                                                                                                                      |
 |------------------------------------|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
