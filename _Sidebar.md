@@ -1,80 +1,66 @@
 # User guide
 
-## 0 – [Intro](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro)
+## [System requirements](/system-requirements.md)
 
-* [What is UnitTestBot C/C++](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro#what-is-unittestbot-cc)
-* [Why to install both server and client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro#why-to-install-both-server-and-client)
-* [Make sure you can build your project](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro#make-sure-you-can-build-your-project)
-* [Check the supported language features](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/Intro#check-the-supported-language-features)
+## [UnitTestBot server](/install-server.md)
 
-## 1 – [Check system requirements](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/system-requirements)
+* [**Linux**]()
+   * [Local installation](/install-server-on-ubuntu.md)
+   * [Remote installation via Docker](/linux-remote.md)
+* [**Windows**](/windows.md)
+   * [Local installation via WSL](/windows-local.md)
+   * [Remote installation via Docker](/windows-remote.md)
+* [**macOS**](/macos.md)
 
-## 2 – [Install the UnitTestBot server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server)
+## [UnitTestBot client](/install_client.md)
 
-* [For **Linux** or **macOS**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/linux-macos)
-   * [Set up Docker](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
-   * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
-   * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
-* [For **Windows**](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/windows)
-   * Using WSL
-      * [Set up WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
-      * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
-      * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
-   * Using Docker via WSL
-      * [Set up WSL](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-wsl)
-      * [Set up Docker](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/set-up-docker-os)
-      * [Install dependencies and GCC](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-dependencies-gcc9)
-      * [Install server](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install-server-on-ubuntu)
+### [Visual Studio Code plugin](/vscode-overall.md)
 
-## 3 – [Install the UnitTestBot client](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/install_client)
+* [Install and configure the plugin](/vscode-install-and-configure.md)
+* [Generate tests with default configuration](/vscode-generate-tests.md)
+* [Fine-tune test generation](/vscode-fine-tune.md)
+* [Get use of test results](/vscode-get-use-of-results.md)
 
-### 3a – [Visual Studio Code plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vscode-overall)
+### [CLion plugin](/clion-overall.md)
 
-* [Install and configure the plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vscode-install-and-configure)
-* [Generate tests with default configuration](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vscode-generate-tests)
-* [Fine-tune test generation](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vscode-fine-tune)
-* [Get use of test results](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/vscode-get-use-of-results)
+* [Install and configure the plugin](/clion-install-and-configure.md)
+* [Generate tests with default configuration](/clion-generate-tests.md)
+* [Fine-tune test generation](/clion-fine-tune.md)
+* [Get use of test results](/clion-get-use-of-results.md)
 
-### 3b – [CLion plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-overall)
-
-* [Install and configure the plugin](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-install-and-configure)
-* [Generate tests with default configuration](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-generate-tests)
-* [Fine-tune test generation](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-fine-tune)
-* [Get use of test results](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/clion-get-use-of-results)
-
-### 3c – [GitHub Action](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/GitHub-action)
+## [GitHub Action](/GitHub-action.md)
 
 ## Supported syntax
 
-* [C](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/c-syntax)
-* [C++](https://github.com/olganaumenko/UTBotCPPWiki_test/wiki/cpp-syntax)
+* [C](/c-syntax.md)
+* [C++](/cpp-syntax.md)
 
 # Contributor guides
 
 ## Developer guides
 
-* To do
-* Create a release
-* Testing release in Docker
-* Label usage guideline
-* Troubleshooting
+* [To do](todo)
+* [Create a release](create-release)
+* [Testing release in Docker](testing-release-utbotcpp-in-docker)
+* [Label usage guideline](Labels-usage-guidelines)
+* [Troubleshooting](troubleshooting)
 
 ## Advanced
 
-* How UTBot works
-* How types are fetched and stored
-* Makefiles
-* Symbolic Stdin
-* Lazy initialization
-* Symcretes
-* Objects of symbolic size
-* UTBot Logging Principles
-* Targets
-* Compile database
-* Coverage
-* Generating and running tests
-* Incrementality
-* Linking bitcode
-* Preparing sources for KLEE
-* Stubs inside
-* KLEE patches
+* [How UTBot Works](utbot-inside)
+* [How types are fetched and stored](types-fetching)
+* [Makefiles](makefiles)
+* [Symbolic Stdin](symbolic-stdin)
+* [UTBot Logging Principles](utbot-logging)
+* [Targets](targets)
+* [Compile database](compile-database)
+* [Coverage](coverage)
+* [Generating and running test](generating-and-running-tests)
+* [Incrementality](incrementality)
+* [Linking bitcode](linking-bitcode)
+* [Preparing source for klee](preparing-sources-for-klee)
+* [Stubs inside](stubs-inside)
+* [KLEE patches](klee-patches)
+* [Lazy initialization](LI)
+* [Symcretes](Symcretes)
+* [Objects of symbolic size](Symsizes)
