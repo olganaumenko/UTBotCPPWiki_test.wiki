@@ -8,7 +8,9 @@ The KLEE engine is built on top of the LLVM compiler infrastructure and can auto
 unit testing. While it is a well-developed and maintained tool, it requires environment preparation, preprocessing, 
 and afterwork.
 
-UnitTestBot C/C++ automates all these stages and provides users with a step-by-step wizard UI. 
+UnitTestBot C/C++ automates all these stages and provides users with a step-by-step wizard UI. It generates 
+ready-to-use C++ test cases in [Google Test](http://google.github.io/googletest/) format — with inputs, method 
+bodies, and auto-generated stubs.
 
 ## Why to install both server and client
 
@@ -17,8 +19,7 @@ and a particular solver. The other version of the necessary utility may be insta
 machine — it may cause a version conflict: one cannot use different LLVM or compiler versions in a one-machine configuration.
 
 We implemented UnitTestBot C/C++ based on a client-server model: it is a separate server where UnitTestBot C/C++ 
-deploys the necessary _toolchain_ and performs the _resource-consuming operations_. The 
-server may be local or remote, if necessary.
+deploys the necessary _toolchain_ and performs the _resource-consuming operations_, and the client is an IDE plugin.
 
 ## Make sure you can build your project
 
