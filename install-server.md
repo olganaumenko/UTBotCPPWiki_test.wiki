@@ -3,13 +3,13 @@
 To meet [system requirements](system-requirements), 
 choose one of the UnitTestBot C/C++ installation options and prepare the corresponding environment:
 
-* [**Linux**](/linux.md)
-	* [Local installation](/install-server-on-ubuntu.md)
-	* [Remote installation via Docker](/linux-remote.md)
-* [**Windows**](/windows.md)
-	* [Local installation via WSL](/windows-local.md)
-	* [Remote installation via Docker](/windows-remote.md)
-* [**macOS**](/macos.md)
+* [**Linux**](linux)
+	* [Local installation](install-server-on-ubuntu)
+	* [Remote installation via Docker](linux-remote)
+* [**Windows**](windows)
+	* [Local installation via WSL](windows-local)
+	* [Remote installation via Docker](windows-remote)
+* [**macOS**](macos)
 
 **Local or remote?**
 
