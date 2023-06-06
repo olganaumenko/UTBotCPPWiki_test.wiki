@@ -1,7 +1,7 @@
 # Install the UnitTestBot C/C++ server
 
 To meet 
-[[system-requirements|system requirements]]
+[[system-requirements|System Requirements]]
 [system requirements](wiki/system-requirements), 
 choose one of the UnitTestBot C/C++ installation options and prepare the corresponding environment:
 
