@@ -7,30 +7,29 @@ It can be also downloaded via a direct link: https://github.com/UnitTestBot/UTBo
 
 UnitTestBot is a plugin for IntelliJ IDEA. 
 
-To reproduce test generation results, you need to install UnitTestBot (the artifact provided) into your IntelliJ IDEA (File > Settings > Plugins > Install plugin from disk).
+To reproduce test generation results, you need to install UnitTestBot (the artifact provided) into your IntelliJ IDEA ("File" > "Settings" > "Plugins" > "Install plugin from disk").
 
-For ech test generation, one should specify the following:
-- Test generation method (symbolic execution or fuzzing or both). Go to File > Settings > Tools > UnitTestBot and set the proportion with a slider.
-- Please disable the Enable summaries generation checkbox, but this step is not crucial.
+For each test generation, one should specify the following:
+- Test generation method (symbolic execution or fuzzing or both). Go to "File" > "Settings" > "Tools" > "UnitTestBot" and set the proportion with a slider.
+- Please disable the "Enable summaries generation" checkbox, but this step is not crucial.
 
 To generate tests for a method or a class:
 
-- open it in an IDE editor 
-- locate the cursor inside this method or class
-- press Shift + Alt + U or right-click and choose to Generate Tests with UnitTestBot
-- change settings in the dialog window if required
-- press OK
-- the class with generated tests will be opened as soon as the generation is completed
+1. Open a method or a class in an IDE editor.
+2. Locate the cursor inside this method or class.
+3. Press Shift + Alt + U or right-click and choose to "Generate Tests with UnitTestBot".
+4. Change settings in the dialog window if required.
+5. Press OK — he class with generated tests will be opened as soon as the generation is completed.
 
 Please specify the most important settings:
-*Tests type*: unit or integration tests
-*Spring configuration*: no configuration or one of the existing ones
+- "Tests type": unit or integration tests
+- "Spring configuration": no configuration or one of the existing ones
 
 *To generate tests for the whole package*
 
-Right-click on it in the Project tool window in the IDE.
-Choose to Generate Tests with UnitTestBot.
-Further steps are similar to those for generating tests for a method or a class.
+1. Right-click on it in the Project tool window in the IDE.
+2. Choose to "Generate Tests with UnitTestBot".
+3. Further steps are similar to those for generating tests for a method or a class.
 
 **How to reproduce “small” examples?**
 
@@ -39,29 +38,30 @@ All the "small" examples mentioned in the article are located in the following r
 The methods under tests are listed in the README section. The first column is the name of the method under test, the second one describes generation settings while the third one shows the name of the class with the tests generated.
 
 The most representative examples are:
-For Section 3.2: Sstandard unit tests — OrderService.isMajorityExpensive
-For Ssection 3.3: Spring-specific unit tests — CalculatorService.calcSquareSum
-For Section 3.4: Iintegration tests — OrderService.isNotEmpty
+
+For Section 3.2: Standard unit tests — OrderService.isMajorityExpensive
+For Section 3.3: Spring-specific unit tests — CalculatorService.calcSquareSum
+For Section 3.4: Integration tests — OrderService.isNotEmpty
 
 Generated tests are located in classes (respectively):
-OrderServiceUnitTests,
-CalculatorServiceWithConfigurationTests,
-OrderServiceIntegrationTests.
+- OrderServiceUnitTests,
+- CalculatorServiceWithConfigurationTests,
+- OrderServiceIntegrationTests.
 
 It may also be interesting to pay attention to the example of the generated tests for the controllers located in OrderControllerTests.
 
 To reproduce test generation, please use the following settings:
 
-OrderService.isMajorityExpensive 
+* OrderService.isMajorityExpensive 
 100% symbolic, Unit tests, No configuration
 
-CalculatorService.calcSquareSum 
+* CalculatorService.calcSquareSum 
 100% symbolic, Unit tests, Spring configuration = DemoApplication 
 
-OrderService.isNotEmpty 
+* OrderService.isNotEmpty 
 100% fuzzing, Integration tests, Spring configuration = DemoApplication 
 
-OrderController.isMajorityExpensive 
+* OrderController.isMajorityExpensive 
 100% fuzzing, Integration tests, Spring configuration = DemoApplication 
 
 Please note that there are other possible proportions of time allocated for symbolic execution or fuzzing that allow us to get the same generated tests. The suggested proportions of 0/100 or 100/0 are used solely for better reproducibility.
